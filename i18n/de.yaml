@@ -222,19 +222,3 @@
 
 - id: hero_how_it_works
   translation: So funktioniert es
-
-# Hero journey animation (layouts/partials/hero-journey.html)
-- id: journey_without
-  translation: "Ohne TeamWheels"
-- id: journey_with
-  translation: "Mit TeamWheels"
-- id: journey_toggle_label
-  translation: "Den Arbeitsweg vergleichen"
-- id: journey_pause
-  translation: "Animation anhalten"
-- id: journey_play
-  translation: "Animation abspielen"
-- id: journey_caption_without
-  translation: "Jeder fährt allein: Stau, Abgase und ein voller Parkplatz … man kreist und ärgert sich."
-- id: journey_caption_with
-  translation: "3 Autos statt 9: Kollegen werden unterwegs abgeholt, man plaudert, parkt sofort – und fährt auch zwischen Standorten gemeinsam."

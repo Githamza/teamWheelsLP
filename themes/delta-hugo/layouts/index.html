@@ -49,10 +49,6 @@
              CTA and the guided-demo form. */}}
       <div class="container container-delta block">
         <div class="hero-centered text-center mx-auto">
-          {{/* `.hero-art`: the H1 over the isometric "with / without TeamWheels"
-               backdrop (`banner.journey.enable`, partials/hero-journey.html) */}}
-          <div class="hero-art">
-          {{ with .journey }}{{ if .enable }}{{ partial "hero-journey.html" $ }}{{ end }}{{ end }}
           <h1 class="title text-xl hero-centered__title">
             {{ .title | markdownify }}
             {{ with .title_accent }}
@@ -75,7 +71,6 @@
               {{- end }}</span></span>
             {{ end }}
           </h1>
-          </div>
           {{/* `lede_logo`: the first "TeamWheels" in the lede becomes the
                logo, split in two crops so each part can be sized against the
                text: the icon square, then the handwritten wordmark
@@ -94,8 +89,7 @@
             {{ end }}{{ end }}
             <p class="hero-centered__lede">{{ $lede | safeHTML }}</p>
           {{ end }}
-          {{/* Announcement pill under the lede (`banner.announcement`) — moved below
-               so the space above the H1 belongs to the journey backdrop:
+          {{/* Announcement pill under the lede (`banner.announcement`):
                "NOUVELLE VERSION | [Teams] Voir sur le Microsoft Store →",
                links to the Teams app's marketplace listing. */}}
           {{ with .announcement }}

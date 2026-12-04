@@ -226,19 +226,3 @@
 
 - id: hero_how_it_works
   translation: Bekijk hoe het werkt
-
-# Hero journey animation (layouts/partials/hero-journey.html)
-- id: journey_without
-  translation: "Zonder TeamWheels"
-- id: journey_with
-  translation: "Met TeamWheels"
-- id: journey_toggle_label
-  translation: "Vergelijk het woon-werkverkeer"
-- id: journey_pause
-  translation: "Animatie pauzeren"
-- id: journey_play
-  translation: "Animatie afspelen"
-- id: journey_caption_without
-  translation: "Iedereen rijdt alleen: files, uitstoot en een volle parkeerplaats… rondjes rijden en ergernis."
-- id: journey_caption_with
-  translation: "3 auto's in plaats van 9: collega's worden onderweg opgehaald, kletsen, parkeren meteen – en carpoolen ook tussen vestigingen."

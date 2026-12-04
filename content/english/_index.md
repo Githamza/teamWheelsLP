@@ -15,8 +15,6 @@ banner:
   announcement:   # pill → Microsoft Store listing (teams_app.marketplace_url)
     label: "New version"
     text: "View on the Microsoft Store"
-  journey:        # isometric "without / with TeamWheels" animation
-    enable: true
   title: "Corporate carpooling"
   title_accent: "built into the tools you use every day"   # gradient 2nd line, ends with the logos
   rotating_logos:   # exactly 2 (CSS animation is tuned for 2 logos)

@@ -20,8 +20,6 @@ banner:
   announcement:   # pastille au-dessus du titre → fiche Microsoft Store (teams_app.marketplace_url)
     label: "Nouvelle version"
     text: "Voir sur le Microsoft Store"
-  journey:        # animation 3D isométrique « sans / avec TeamWheels » au-dessus du titre
-    enable: true
   title: "Le covoiturage de vos salariés"
   title_accent: "au cœur de vos outils quotidiens"   # 2e ligne en dégradé, se termine par les logos
   rotating_logos:   # exactement 2 (animation CSS calée sur 2 logos)

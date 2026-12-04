@@ -217,56 +217,7 @@ main:empty,.main-block:empty{display:none}
 }
 @media(prefers-reduced-motion:reduce){.hero-logo-roll__track{animation:none}}
 
-/* === Hero journey backdrop (partials/hero-journey.html + assets/js/hero-journey.js) ===
-   The isometric city lives *behind* the pill + H1 (.hero-art), full hero
-   width, and melts into the background: canvas masked on all four sides,
-   a soft veil of the hero colour behind the text keeps the H1 crisp.
-   Absolutely positioned → no layout shift; fades in once drawn. */
-.hero-art{position:relative}
-/* the road *is* the swoosh here: hide the banner's own top-right swoosh */
-.wave-block:has(.hero-journey) .has-wave .wave-right{display:none}
-.hero-art>.hero-centered__title{position:relative;z-index:1}
-/* room above the H1 for the road, its loops and the companies */
-.hero-art:has(.hero-journey){padding-top:10rem}
 .hero-pill--below{margin-top:-1rem;margin-bottom:2rem}
-.hero-journey{position:absolute;inset:0;z-index:0;pointer-events:none}
-.hero-journey__stage{position:absolute;top:2rem;bottom:-2.5rem;left:calc(50% - 50vw);right:calc(50% - 50vw)}
-.hero-journey__stage canvas{display:block;width:100%;height:100%;opacity:0;transition:opacity 1.2s ease;
-  -webkit-mask-image:linear-gradient(90deg,transparent 1%,#000 7%,#000 93%,transparent 99%),linear-gradient(180deg,transparent 0,#000 7%,#000 35%,transparent 95%);
-  -webkit-mask-composite:source-in;
-  mask-image:linear-gradient(90deg,transparent 1%,#000 7%,#000 93%,transparent 99%),linear-gradient(180deg,transparent 0,#000 7%,#000 35%,transparent 95%);
-  mask-composite:intersect}
-.hero-journey.is-ready .hero-journey__stage canvas{opacity:.92}
-.hero-journey__veil{position:absolute;inset:0;z-index:1;background:radial-gradient(33% 34% at 50% 67%,rgba(214,222,236,.85) 0,rgba(214,222,236,.6) 55%,rgba(214,222,236,0) 100%)}
-.hero-journey__haze{position:absolute;inset:0;z-index:1;opacity:0;background:radial-gradient(50% 55% at 50% 55%,rgba(140,130,115,.45),rgba(140,130,115,0) 100%);transition:opacity .4s linear}
-/* tiny corner control: which story is playing + pause (WCAG 2.2.2) */
-.hero-journey__ctrl{position:absolute;left:50%;top:-2rem;transform:translateX(-50%);z-index:2;display:inline-flex;align-items:center;gap:.15rem;padding:.15rem;border-radius:999px;background:rgba(255,255,255,.72);border:1px solid rgba(11,19,43,.07);box-shadow:0 4px 14px -8px rgba(77,81,169,.45);pointer-events:auto;opacity:0;transition:opacity .6s ease}
-.hero-journey.is-ready .hero-journey__ctrl{opacity:1}
-.hero-journey__btn,.hero-journey__pause{border:0;background:transparent;color:#6a6f88;font-size:.8rem;font-weight:600;line-height:1.2;cursor:pointer;border-radius:999px;transition:background-color .2s ease,color .2s ease}
-.hero-journey__btn{padding:.3rem .75rem;white-space:nowrap}
-.hero-journey__btn:hover,.hero-journey__pause:hover{color:#1f2433}
-.hero-journey__btn.is-active{background:#7a7f92;color:#fff}
-.hero-journey__btn.is-active[data-mode="with"]{background:linear-gradient(90deg,#4d51a9,#6d4fc7)}
-/* Sliding pill (added by hero-journey.js → .has-pill): one background that glides
-   to the active button and fades grey → brand gradient; without JS the
-   .is-active backgrounds above stay as the fallback. */
-.hero-journey__ctrl.has-pill{isolation:isolate}
-.has-pill .hero-journey__btn,.has-pill .hero-journey__btn.is-active{background:transparent;position:relative;z-index:1}
-.hero-journey__pill{position:absolute;top:.15rem;bottom:.15rem;left:0;width:0;border-radius:999px;background:#7a7f92;z-index:0;pointer-events:none}
-.hero-journey__pill::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,#4d51a9,#6d4fc7);opacity:0}
-.hero-journey__pill.is-with::after{opacity:1}
-.pill-anim .hero-journey__pill{transition:left .35s cubic-bezier(.65,0,.35,1),width .35s cubic-bezier(.65,0,.35,1)}
-.pill-anim .hero-journey__pill::after{transition:opacity .35s ease}
-.hero-journey__btn:focus-visible,.hero-journey__pause:focus-visible{outline:2px solid #4d51a9;outline-offset:2px}
-.hero-journey__pause{display:inline-flex;align-items:center;justify-content:center;width:1.5rem;height:1.5rem}
-.hero-journey__pause[hidden]{display:none}
-.hero-journey__pause .is-play,.hero-journey__pause[aria-pressed="true"] .is-pause{display:none}
-.hero-journey__pause[aria-pressed="true"] .is-play{display:block}
-.hero-journey__sr{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-/* mobile: control on top, then the whole road band (full width), its
-   lower part tucked behind the first lines of the H1 under a soft veil */
-@media(max-width:767px){.hero-art:has(.hero-journey){margin-top:-1.5rem;padding-top:calc(2.2rem + 17vw)}.hero-journey__stage{top:1.9rem;bottom:auto;height:36vw}.hero-journey__veil{background:radial-gradient(70% 45% at 50% 92%,rgba(214,222,236,.85),rgba(214,222,236,0) 100%)}.hero-journey__ctrl{top:0}.hero-journey__btn{font-size:.74rem;padding:.25rem .6rem}}
-@media(prefers-reduced-motion:reduce){.hero-journey__stage canvas,.hero-journey__haze,.hero-journey__ctrl,.hero-journey__pill,.hero-journey__pill::after{transition:none!important}}
 </style>
 
 <!-- plugins + stylesheet (deferred to unblock rendering) -->
