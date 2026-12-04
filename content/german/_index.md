@@ -13,13 +13,13 @@ banner:
   announcement:   # pill → Microsoft Store listing (teams_app.marketplace_url)
     label: "Neue Version"
     text: "Im Microsoft Store ansehen"
-  title: "Fahrgemeinschaften im Unternehmen"
-  title_accent: "direkt in Ihren täglichen Tools"   # gradient 2nd line, ends with the logos
+  title: "Fahrgemeinschaften im Unternehmen,"
+  title_accent: "direkt in Microsoft Teams und Copilot"   # gradient 2nd line, ends with the logos
   rotating_logos:   # exactly 2 (CSS animation is tuned for 2 logos)
   - src: "images/microsoft-teams-icon.svg"
-    alt: "Microsoft Teams"
+    alt: ""   # decorative: kept out of the H1 text
   - src: "images/microsoft-copilot-icon.svg"
-    alt: "Microsoft Copilot"
+    alt: ""   # decorative: kept out of the H1 text
   lede: "TeamWheels bringt Mitarbeitende mit derselben Strecke zusammen und steuert Ihr Fahrgemeinschaftsprogramm – von der Anmeldung bis zu den Pendlerleistungen."
   lede_logo: "images/logo.png"   # "TeamWheels" swapped for the logo
   # previous two-column texts, not shown in the centered layout

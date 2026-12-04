@@ -15,13 +15,13 @@ banner:
   announcement:   # pill → Microsoft Store listing (teams_app.marketplace_url)
     label: "New version"
     text: "View on the Microsoft Store"
-  title: "Corporate carpooling"
-  title_accent: "built into the tools you use every day"   # gradient 2nd line, ends with the logos
+  title: "Corporate carpooling,"
+  title_accent: "built into Microsoft Teams and Copilot"   # gradient 2nd line, ends with the logos
   rotating_logos:   # exactly 2 (CSS animation is tuned for 2 logos)
   - src: "images/microsoft-teams-icon.svg"
-    alt: "Microsoft Teams"
+    alt: ""   # decorative: kept out of the H1 text
   - src: "images/microsoft-copilot-icon.svg"
-    alt: "Microsoft Copilot"
+    alt: ""   # decorative: kept out of the H1 text
   lede: "TeamWheels matches employees who share the same commute and runs your carpool program, from sign-up to commuter benefits."
   lede_logo: "images/logo.png"   # "TeamWheels" swapped for the logo
   # previous two-column texts, not shown in the centered layout

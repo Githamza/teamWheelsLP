@@ -13,13 +13,13 @@ banner:
   announcement:   # pill → Microsoft Store listing (teams_app.marketplace_url)
     label: "Nueva versión"
     text: "Ver en Microsoft Store"
-  title: "El coche compartido en la empresa"
-  title_accent: "integrado en sus herramientas de cada día"   # gradient 2nd line, ends with the logos
+  title: "El coche compartido en la empresa,"
+  title_accent: "integrado en Microsoft Teams y Copilot"   # gradient 2nd line, ends with the logos
   rotating_logos:   # exactly 2 (CSS animation is tuned for 2 logos)
   - src: "images/microsoft-teams-icon.svg"
-    alt: "Microsoft Teams"
+    alt: ""   # decorative: kept out of the H1 text
   - src: "images/microsoft-copilot-icon.svg"
-    alt: "Microsoft Copilot"
+    alt: ""   # decorative: kept out of the H1 text
   lede: "TeamWheels conecta a los empleados que hacen el mismo trayecto y gestiona su programa de coche compartido, desde la inscripción hasta los beneficios de movilidad."
   lede_logo: "images/logo.png"   # "TeamWheels" swapped for the logo
   # previous two-column texts, not shown in the centered layout
