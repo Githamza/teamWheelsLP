@@ -48,6 +48,11 @@
          (the demo video's poster moves below the fold) → the SVG preload in
          the else branch below is the right one. */}}
     {{ $launchOn := false }}{{ with .Params.launch_video }}{{ $launchOn = .enable }}{{ end }}
+    {{/* …except in the one-column hero (`banner.layout: centered`), which has
+         no media column: it shows the demo video's poster even when a launch
+         video exists (see index.html), so the SVG would be preloaded for
+         nothing — 400 KB at high priority, ahead of the real LCP image. */}}
+    {{ if eq .Params.banner.layout "centered" }}{{ $launchOn = false }}{{ end }}
     {{ if and .IsHome (not $launchOn) }}{{ with .Params.video_demo }}{{ if and .enable (or .mp4 .webm) }}{{ with .poster }}{{ with resources.Get . }}
       {{ $heroPoster = (.Resize "1100x webp").RelPermalink }}
     {{ end }}{{ end }}{{ end }}{{ end }}{{ end }}
