@@ -94,34 +94,9 @@ $(document).ready(function () {
 		});
 	}
 
-	// brandCarousel fix
-	if($(".brand-carousel").length !== 0) {
-		new Swiper('.brand-carousel.swiper', {
-			speed: 400,
-			loop: true,
-			grabCursor: true,
-			pagination: {
-				el: '.swiper-pagination',
-				type: 'bullets',
-				clickable: true
-			},
-			breakpoints: {
-				// when window width is >= 320px
-				320: {
-					slidesPerView: 2
-				},
-				480: {
-					slidesPerView: 3
-				},
-				767: {
-					slidesPerView: 4
-				},
-				991: {
-					slidesPerView: 5
-				}
-			}
-		});
-	}
+	// (Swiper and GLightbox are no longer bundled: no page uses a carousel or
+	// a gallery. To bring one back, re-add the plugins in hugo.toml and the
+	// matching `new Swiper(...)` init here.)
 
 	// tab
 	$('.tab-content').find('.tab-pane').each(function (idx, item) {
@@ -157,31 +132,5 @@ $(document).ready(function () {
 		$(this).parent().find('.fas fa-minus').removeClass('fas fa-minus').addClass('fas fa-plus');
 	});
 
-	
-	//post carousel
-	new Swiper('.post-carousel.swiper', {
-		speed: 400,
-		slidesPerView: 1,
-		loop: true,
-		pagination: {
-			el: '.swiper-pagination',
-			type: 'bullets',
-			clickable: true
-		}
-	});
-
-
-	//testiminials carousel
-	new Swiper('.testimonials-carousel.swiper', {
-		speed: 400,
-		loop: true,
-		grabCursor: true,
-		autoHeight: true,
-		pagination: {
-			el: '.swiper-pagination',
-			type: 'bullets',
-			clickable: true
-		},
-	});
 
 });
