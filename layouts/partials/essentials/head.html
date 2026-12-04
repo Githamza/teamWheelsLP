@@ -103,7 +103,14 @@
   }
   window.twLate=function(f){done?f():q.push(f)};
   ev.forEach(function(e){addEventListener(e,run,{capture:true,passive:true})});
-  function onload(){setTimeout(run,1)}
+  // Not right at load: the hero image can paint a few frames after the load
+  // event, and tags starting before that paint compete with it (and are
+  // counted against LCP by Lighthouse). Wait for two frames plus a margin.
+  function onload(){
+    var go=function(){setTimeout(run,1500)};
+    if('requestAnimationFrame' in window)requestAnimationFrame(function(){requestAnimationFrame(go)});
+    setTimeout(run,3500);
+  }
   if(document.readyState==='complete')onload();else addEventListener('load',onload,{once:true});
 })();
 </script>

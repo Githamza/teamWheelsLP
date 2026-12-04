@@ -36,7 +36,11 @@
   }
 
   function schedule() {
-    if ('requestIdleCallback' in window) {
+    // Same queue as the marketing tags when it exists: after the first
+    // interaction, or shortly after the page has painted.
+    if (window.twLate) {
+      window.twLate(detect);
+    } else if ('requestIdleCallback' in window) {
       requestIdleCallback(detect, { timeout: 3000 });
     } else {
       setTimeout(detect, 1500);
