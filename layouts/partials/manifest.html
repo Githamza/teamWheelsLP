@@ -1,0 +1,11 @@
+{{/* Project override of the pwa module's partial: the module links
+     /manifest.webmanifest, but each language publishes its own manifest under
+     its prefix (/fr/manifest.webmanifest, …), so the root URL was a 404 on
+     every page. */}}
+<link rel="manifest" href="{{ `manifest.webmanifest` | relLangURL }}" />
+<meta
+  name="msapplication-TileColor"
+  content="{{ site.Params.variables.color_primary | default `#ddd` }}" />
+<meta
+  name="theme-color"
+  content="{{ site.Params.variables.body_color | default `#ffffff` }}" />

@@ -29,7 +29,7 @@
   {{- end -}}
 {{- end -}}
 <details class="lang-switch" translate="no">
-  <summary class="lang-switch__current" aria-label="{{ i18n `select_language` | default `Select language` }}: {{ $current.name }}">
+  <summary class="lang-switch__current" aria-label="{{ $current.code }} – {{ i18n `select_language` | default `Select language` }}: {{ $current.name }}">
     {{ partial "essentials/flag.html" $current.lang }}
     <span class="lang-switch__label">{{ $current.code }}</span>
     <svg class="lang-switch__caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true" focusable="false"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>

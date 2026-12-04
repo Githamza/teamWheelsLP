@@ -692,7 +692,7 @@ $gutters: (
 
     small {
       font-size: .7rem;
-      opacity: .75;
+      opacity: .9; // .75 fell just under the 4.5:1 contrast minimum
     }
 
     strong {
@@ -702,6 +702,13 @@ $gutters: (
 
   &__admin {
     opacity: .85;
+
+    // darker than the default link blue, which only reached 2.8:1 on the
+    // hero background
+    a,
+    .teams-install__admin-copy {
+      color: #34388f;
+    }
 
     a {
       font-weight: 600;
@@ -1048,6 +1055,9 @@ $promo-indigo-dark: #2b2d7c;
 // ============================================================
 // `!important` because .title / .subtitle extend Bootstrap's
 // .text-capitalize, which is itself !important.
+// PurgeCSS can't match a language code against the built HTML, so these
+// rules are fenced off from it (see postcss.config.js).
+/*! purgecss start ignore */
 :is(:lang(de), :lang(es), :lang(nl)) :is(.title, .subtitle, .btn, .accordion-button, h1, h2, h3, h4, a) {
   text-transform: none !important;
 }
@@ -1056,6 +1066,7 @@ $promo-indigo-dark: #2b2d7c;
   hyphens: auto;
   overflow-wrap: break-word;
 }
+/*! purgecss end ignore */
 
 // One-line pointer under a banner H1 (benefits.html, `banner.notice`)
 .banner-notice {
