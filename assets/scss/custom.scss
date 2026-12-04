@@ -353,33 +353,51 @@ $gutters: (
   }
 }
 
-// ─── FontAwesome font-display override ───────────────────────────────────────
-// The font-awesome hugo-module ships its @font-face rules with
-// `font-display: block`, which hides icon text for up to 3s (Lighthouse flags
-// this under "Ensure text remains visible during webfont load"). custom.scss is
-// imported last in style.scss, so it is concatenated AFTER the font-awesome
-// plugin CSS — these identical @font-face declarations therefore win the
-// cascade and only flip font-display to `swap`. Only the two faces actually
-// loaded by this site (brands.css + solid.css per hugo.toml) are overridden.
+// ─── FontAwesome fonts: self-hosted, with a subset for the icons in use ──────
+// The font-awesome hugo-module's @font-face rules point at cdnjs (a
+// third-party connection during first paint) and use `font-display: block`.
+// custom.scss is imported last in style.scss, so the declarations below win
+// the cascade. Each family is declared twice:
+//   1. the full font (static/fonts/fa-*-400|900.woff2, Font Awesome Free
+//      6.2.0) — 150 KB + 107 KB, fetched only if a page shows an icon that
+//      is not in the subset;
+//   2. a subset holding just the icons the site uses today (< 3 KB each),
+//      limited to their code points with `unicode-range`. Declared last, it
+//      is preferred for those code points.
+// So a new icon keeps working without touching this file; add its code point
+// to the subset only to keep it off the full font. Subsets were made with
+//   pyftsubset fa-solid-900.ttf --unicodes=<list below> --flavor=woff2
 @font-face {
   font-family: "Font Awesome 6 Brands";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/webfonts/fa-brands-400.woff2")
-      format("woff2"),
-    url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/webfonts/fa-brands-400.ttf")
-      format("truetype");
+  src: url("/fonts/fa-brands-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Font Awesome 6 Brands";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/fa-brands-400-site.woff2") format("woff2");
+  unicode-range: U+F08C; // linkedin
 }
 @font-face {
   font-family: "Font Awesome 6 Free";
   font-style: normal;
   font-weight: 900;
   font-display: swap;
-  src: url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/webfonts/fa-solid-900.woff2")
-      format("woff2"),
-    url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/webfonts/fa-solid-900.ttf")
-      format("truetype");
+  src: url("/fonts/fa-solid-900.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Font Awesome 6 Free";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/fonts/fa-solid-900-site.woff2") format("woff2");
+  // plus, check, times, check-circle, arrow-right, minus, angle-left,
+  // angle-right, play-circle, user-circle, shield-alt
+  unicode-range: U+2B, U+F00C-F00D, U+F058, U+F061, U+F068, U+F104-F105, U+F144, U+F2BD, U+F3ED;
 }
 
 // ─────────────────────────────────────────────────────────────
