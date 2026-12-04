@@ -20,13 +20,13 @@ banner:
   announcement:   # pastille au-dessus du titre → fiche Microsoft Store (teams_app.marketplace_url)
     label: "Nouvelle version"
     text: "Voir sur le Microsoft Store"
-  title: "Le covoiturage de vos salariés"
-  title_accent: "au cœur de vos outils quotidiens"   # 2e ligne en dégradé, se termine par les logos
-  rotating_logos:   # exactement 2 (animation CSS calée sur 2 logos)
+  title: "Covoiturage domicile-travail pour vos salariés,"
+  title_accent: "directement dans Microsoft Teams"   # 2e ligne en dégradé, se termine par les logos
+  rotating_logos:   # exactement 2 (animation CSS calée sur 2 logos) ; alt vide = décoratifs, hors du texte du H1
   - src: "images/microsoft-teams-icon.svg"
-    alt: "Microsoft Teams"
+    alt: ""
   - src: "images/microsoft-copilot-icon.svg"
-    alt: "Microsoft Copilot"
+    alt: ""
   lede: "TeamWheels met en relation vos salariés qui font le même trajet et pilote votre programme de covoiturage, de l'inscription au forfait mobilités durables."
   lede_logo: "images/logo.png"   # « TeamWheels » remplacé par le logo (icône + typo manuscrite)
   # anciens textes (layout deux colonnes), non affichés en layout centered
