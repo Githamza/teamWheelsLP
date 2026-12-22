@@ -1,0 +1,18 @@
+# Single source of truth for TeamWheels pricing.
+# One plan per company (one Microsoft 365 tenant), chosen by the number of
+# employees registered on TeamWheels. Prices are euros excl. VAT, per month.
+#
+# Read by the pricing cards (layouts/partials/pricing/tiers.html), the
+# markdown version of the page and the schema.org offers. Free text (FAQ, meta
+# descriptions, articles, static/llms.txt) repeats the amounts by hand: search
+# for the old amount when a price changes.
+currency: EUR
+billing: monthly_per_tenant_excl_vat
+metric: registered_users
+commitment: quarterly
+trial: { days: 30, max_employees: 50 }
+tiers:
+  - { id: s, min: 1, max: 99, price: 149 }
+  - { id: m, min: 100, max: 299, price: 290 }
+  - { id: l, min: 300, max: 999, price: 590 }
+  - { id: enterprise, min: 1000, max: null, price: null }

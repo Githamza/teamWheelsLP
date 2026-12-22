@@ -4,7 +4,7 @@ seoTitle: "Oxycar alternative for corporate carpooling"
 description: "Oxycar was liquidated in 2023. TeamWheels vs Oxycar comparison, a four-step migration and an FAQ to relaunch employee carpooling in Microsoft Teams."
 slug: "oxycar-alternative"
 date: 2026-11-03
-lastmod: 2026-11-03
+lastmod: 2026-12-22
 draft: false
 layout: "pillar"
 keywords: ["oxycar alternative", "oxycar", "oxycar carpooling", "corporate carpooling microsoft teams", "corporate carpooling software"]
@@ -23,7 +23,7 @@ faq:
   - question: "Can we recover our Oxycar trip history?"
     answer: "We do not know whether any Oxycar data is still accessible: the proceedings closed in November 2023. Check your own archives (trip records, FMD certificates). In France, commuter-benefit evidence must be kept for at least three years."
   - question: "How much does TeamWheels cost?"
-    answer: "€3 excl. VAT per employee per month (promotional price, down from €5), commuter-benefit records and CO₂ reporting included. The first month is free, then the subscription runs on a quarterly commitment."
+    answer: "One monthly plan per company, from €149 per month excl. VAT for up to 99 users. All sites, commuter-benefit records and CO₂ reporting are included. The first month is free, then the subscription runs on a quarterly commitment."
 ---
 
 **In short:** Oxycar, a French employee carpooling platform based in Alsace, was placed in judicial liquidation in May 2023 and the proceedings were closed in November 2023. If your company or business park used Oxycar, or you are looking for the same kind of tool today, this page compares Oxycar with TeamWheels and explains how to relaunch a carpool program in a few weeks.
@@ -54,7 +54,7 @@ Oxycar information is what was published before the liquidation. Where something
 | **Reporting** | Not disclosed | Participation, trips, CO₂ avoided (Scope 3, category 7), parking spaces freed |
 | **Data** | Not disclosed | In your Microsoft 365 tenant, GDPR compliant |
 | **Availability** | France | Available across Europe and North America |
-| **Price** | Not disclosed | €3 excl. VAT per employee per month (promo), first month free, quarterly commitment |
+| **Price** | Not disclosed | First month free, then from €149 per month excl. VAT for up to 99 users, all sites included (quarterly commitment) |
 
 </div>
 

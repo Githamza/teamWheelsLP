@@ -1,74 +1,51 @@
 ---
 title: "Employee Carpooling Pricing | TeamWheels"
-description: "Transparent pricing for your employee rideshare & commute program. First month free, then 3€/seat/month excl. VAT (promo, down from 5€) on a quarterly commitment inside the Microsoft Teams app — all features."
+description: "Corporate carpooling in Microsoft Teams: first month free, then from €149 per month excl. VAT for your whole company. All sites included, quarterly commitment."
 draft: false
 layout: "pricing"
 keywords: "employee rideshare pricing, corporate ridesharing cost, BlaBlaCar for business pricing, Uber for employees cost, Microsoft Teams app pricing, commute management platform pricing, ridesharing software cost, carpool program price, vanpool alternative cost, corporate carpooling pricing, daily commute platform pricing"
 
 # pricing
 pricing:
-  subtitle: "Transparent pricing for every organization"
-  title: "One Price, All Commute Management Features Included"
+  subtitle: "One monthly plan for your whole company, all sites included"
+  title: "Choose by number of users"
 
-# pricing cards
-pricing_card:
-  - name: "First month free"
-    currency: ""
-    price: "0€"
-    populer: false
-    content: "One month to test your employee carpool program — free, no credit card"
-    buy_now_btn_link: ""
-    buy_now_btn_label: ""
-    free_trial_btn_link: "contact"
-    free_trial_btn_label: "Start your free month"
-    teams_install: true   # "Add to Microsoft Teams" button (params teams_app) replaces the trial link
-    features: |
-      * Full Microsoft Teams application
-      * Conversational carpool matching bot
-      * Admin dashboard with CO₂ tracking
-      * Up to 50 employees
-      * Email support
-      * No credit card required
+# free first month, full-width banner above the cards
+pricing_trial:
+  title: "First month free"
+  content: "One month to test your employee carpool program for free, for up to 50 employees, no credit card"
+  btn_link: "contact"
+  btn_label: "Start your free month"
+  teams_install: true   # "Add to Microsoft Teams" button (params teams_app) replaces the link above
 
-  - name: "TeamWheels"
-    currency: ""
-    old_price: "5€ /seat /month excl. VAT"
-    price: "3€ /seat /month excl. VAT"
-    promo_label: "Promo: 40% off"
-    promo_note: "Exclusive limited-time offer"
-    populer: true
-    content: "Complete employee carpooling & commute management"
-    buy_now_btn_link: "contact"
-    buy_now_btn_label: "Get started"
-    free_trial_btn_link: ""
-    free_trial_btn_label: ""
+# pricing cards: one per tier of data/pricing.yaml (ranges and prices live there)
+pricing_plans:
+  btn_link: "contact"
+  btn_label: "Get started"
+  enterprise:
+    name: "Enterprise"
+    btn_label: "Contact us"
     features: |
-      * **Everything in the free first month, plus:**
-      * Unlimited employees
-      * Real-time Scope 3 commute emissions tracking
-      * Automatic mobility & ESG reports
-      * Azure AD / Entra ID SSO included
-      * Advanced participation analytics
-      * Priority support
-      * GDPR-compliant data hosting
-
-  - name: "Enterprise"
-    currency: ""
-    price: "Custom"
-    populer: false
-    content: "For large organizations with complex mobility needs"
-    buy_now_btn_link: "contact"
-    buy_now_btn_label: "Contact us"
-    free_trial_btn_link: ""
-    free_trial_btn_label: ""
-    features: |
-      * **Everything in TeamWheels, plus:**
-      * Multi-site / Multi-entity support
+      * **Everything in the other plans, plus:**
+      * Multi-entity support
       * API & HRIS integrations
       * Guaranteed SLA
       * Dedicated account manager
       * Personalized onboarding & training
       * Custom CSR & Scope 3 reports
+  note: "Only employees registered on TeamWheels are counted. Every feature and all your sites are included. Quarterly commitment."
+  included_title: "Included in every plan"
+  included: |
+    * All your sites included
+    * Full Microsoft Teams application
+    * Conversational carpool matching bot
+    * Admin dashboard
+    * Real-time Scope 3 commute emissions tracking
+    * Automatic mobility & ESG reports
+    * Azure AD / Entra ID SSO included
+    * Advanced participation analytics
+    * Priority support
+    * GDPR-compliant data hosting
 
 # FAQ
 faq:
@@ -86,7 +63,16 @@ faq:
       content: "Install TeamWheels from the [Microsoft Teams Store](https://teams.microsoft.com/l/app/1e3c893b-b545-49ed-a249-1c7a25b0fa46) — your free first month starts right away, no sales call needed. You get one month of full access to TeamWheels for up to 50 employees — no credit card required. Deploy the carpool program in Microsoft Teams and measure adoption and CO₂ impact before deciding to continue. After the free first month, the subscription runs on a quarterly commitment."
 
     - title: "Is there a minimum number of employees?"
-      content: "No. TeamWheels adapts to organizations of all sizes — from 10 to 10,000+ employees. The price stays consistent at 3€/seat/month excl. VAT (promo price, down from 5€). Companies in the USA, UK, and Canada all benefit from the same flat rate."
+      content: "No. The first plan, at €149 per month excl. VAT, covers up to 99 users."
+
+    - title: "Who counts as a user?"
+      content: "Only employees registered on TeamWheels. Those who do not register are not counted, even if the app is installed on their Teams account."
+
+    - title: "What if we have several sites?"
+      content: "All your sites are included in the same plan. For example, a company with three sites and 80 users in total pays €149 per month excl. VAT."
+
+    - title: "What happens if we go over our tier?"
+      content: "The service keeps running as normal. The plan is adjusted at the quarterly renewal, never in the middle of a quarter."
 
     - title: "How do I cancel my subscription?"
       content: "After the free first month, the subscription runs on a quarterly commitment: you can terminate it at the end of each quarter. Your employee data is then deleted in compliance with GDPR."

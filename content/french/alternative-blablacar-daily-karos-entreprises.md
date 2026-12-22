@@ -4,7 +4,7 @@ seoTitle: "Alternative à BlaBlaCar Daily et Karos pour les entreprises (2026)"
 description: "Alternative à BlaBlaCar Daily après le rachat par Karos : les options d'un employeur et un comparatif honnête pour votre covoiturage entreprise."
 slug: "alternative-blablacar-daily-karos-entreprises"
 date: 2026-10-05
-lastmod: 2026-11-03
+lastmod: 2026-12-22
 draft: false
 layout: "pillar"
 keywords: ["alternative karos", "alternative blablacar daily", "blablacar daily alternative", "karos ou blablacar daily", "alternative blablacar daily entreprise", "covoiturage entreprise"]
@@ -61,7 +61,7 @@ Le tableau repose sur les informations publiques des éditeurs et de la presse a
 | **Marque blanche** | Pour les autorités de transport (ex. Île-de-France Mobilités) ; employeurs : non communiqué | Non communiqué | Non communiqué | Oui, sur devis |
 | **Sites isolés hors centre-ville** | Mis en avant pour le périurbain, le rural et les zones d'activité | Mis en avant du périurbain au rural et pour les zones d'activité | Non communiqué | Adapté si assez de salariés partent du même bassin |
 | **Reporting CSRD / scope 3** | Tableau de bord employeur (covoiturages, CO₂ évité) ; CSRD / scope 3 : non communiqué | Tableau de bord employeur avec CO₂ évité ; CSRD / scope 3 : non communiqué | Estimation CO₂ ; CSRD / scope 3 : non communiqué | Export scope 3 poste 7 (trajets, km, CO₂) pour le bilan GES et la CSRD |
-| **Tarification** | Pas de grille employeur publique ; offres d'essai sur certains territoires | Pas de grille employeur publique | Sur devis | Publique : premier mois offert, puis 3 € HT par collaborateur et par mois (tarif promo, engagement trimestriel) |
+| **Tarification** | Pas de grille employeur publique ; offres d'essai sur certains territoires | Pas de grille employeur publique | Sur devis | Publique : premier mois offert, puis dès 149 € HT par mois jusqu'à 99 utilisateurs, tous sites inclus (engagement trimestriel) |
 
 </div>
 

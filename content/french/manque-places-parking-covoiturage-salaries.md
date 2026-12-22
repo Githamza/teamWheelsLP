@@ -4,7 +4,7 @@ seoTitle: "Manque de places de parking en entreprise : le covoiturage"
 description: "Parking d'entreprise saturé : calculer les places libérées par le covoiturage salariés, comparer au coût d'une place construite, et lancer un programme en quelques semaines."
 slug: "manque-places-parking-covoiturage-salaries"
 date: 2026-11-03
-lastmod: 2026-11-03
+lastmod: 2026-12-22
 draft: false
 layout: "pillar"
 keywords: ["manque de places de parking entreprise", "parking entreprise saturé", "covoiturage salariés parking", "places de parking covoiturage", "coût place de parking entreprise", "réduire besoin parking"]
@@ -60,7 +60,7 @@ Résultat : il manque des places quelques jours par semaine, alors que chaque vo
 | Salariés qui covoiturent en binômes | 60 (soit 29 % des conducteurs) |
 | **Places libérées** | 60 × (1 − 1 ÷ 2) = **30 places : déficit résorbé** |
 | Coût de 30 places en ouvrage, autour de 12 000 € HT la place | environ **360 000 € HT** d'investissement |
-| Coût de TeamWheels pour 300 salariés | 300 × 3 € HT × 12 = **10 800 € HT par an** (tarif promotionnel) |
+| Coût de TeamWheels si les 300 salariés s'inscrivent | 590 € HT × 12 = **7 080 € HT par an** (1 788 € HT jusqu'à 99 inscrits) |
 
 Avec des équipages de trois, il suffit de 45 covoitureurs pour libérer les mêmes 30 places. Pour simuler votre site, utilisez le [calculateur d'économies covoiturage](/fr/blog/calculateur-economies-covoiturage-entreprise-co2-roi-2026/), qui estime aussi le CO₂ évité et les économies de carburant.
 
@@ -88,7 +88,7 @@ Le covoiturage ne libère des places que si les salariés l'utilisent vraiment. 
 - **places libérées suivies chaque jour** dans le tableau de bord administrateur, utiles pour attribuer les places réservées aux covoitureurs ;
 - **relevés par salarié** pour verser le forfait mobilités durables, et CO₂ évité pour le [scope 3](/fr/reduire-scope-3-trajets-domicile-travail/).
 
-Installation en environ cinq minutes, premier mois offert, puis 3 € HT par collaborateur et par mois avec engagement trimestriel. Voir le [logiciel de covoiturage entreprise](/fr/corporate-carpooling-software/).
+Installation en environ cinq minutes, premier mois offert, puis dès 149 € HT par mois pour toute l'entreprise, avec engagement trimestriel. Voir le [logiciel de covoiturage entreprise](/fr/corporate-carpooling-software/).
 
 <p class="pillar-cta">
   <a class="btn btn-primary" href="/fr/contact/?src=parking-covoiturage">Demander une démo</a>

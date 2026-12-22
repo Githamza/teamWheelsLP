@@ -4,7 +4,7 @@ seoTitle: "Covoiturage Microsoft Teams : l'appli Teams pour vos salariés"
 description: "Une appli de covoiturage dans Microsoft Teams : vos salariés trouvent un collègue sur leur trajet en écrivant au bot, sans rien installer. Installation AppSource en 5 minutes."
 slug: "covoiturage-microsoft-teams"
 date: 2026-11-04
-lastmod: 2026-11-04
+lastmod: 2026-12-22
 draft: false
 layout: "pillar"
 keywords: ["covoiturage microsoft teams", "appli covoiturage teams", "application covoiturage teams", "covoiturage teams", "bot covoiturage teams", "covoiturage microsoft 365", "covoiturage copilot"]
@@ -29,7 +29,7 @@ faq:
   - question: "Où sont stockées les données de covoiturage ?"
     answer: "L'authentification passe par Entra ID, l'application s'installe dans votre tenant Microsoft 365, les données sont hébergées en Europe et traitées conformément au RGPD. Seules les informations nécessaires à l'appariement sont utilisées  : site, horaires habituels et secteur de départ."
   - question: "Combien coûte l'appli de covoiturage Teams ?"
-    answer: "Le premier mois est offert jusqu'à 50 collaborateurs, sans carte bancaire. Ensuite, 3 € HT par collaborateur et par mois (tarif promotionnel, au lieu de 5 € HT) avec un engagement trimestriel, justificatifs FMD et reporting CO₂ inclus."
+    answer: "Le premier mois est offert jusqu'à 50 collaborateurs, sans carte bancaire. Ensuite, un forfait par entreprise dès 149 € HT par mois jusqu'à 99 utilisateurs, avec un engagement trimestriel. Tous les sites, les justificatifs FMD et le reporting CO₂ sont inclus."
 ---
 
 **L'essentiel :** TeamWheels est une appli de covoiturage qui fonctionne **dans Microsoft Teams**. Vos salariés écrivent au bot pour proposer ou chercher une place, et reçoivent la mise en relation dans Teams. Rien à télécharger, aucun compte à créer : un administrateur l'installe depuis le [Microsoft Teams Store](https://marketplace.microsoft.com/fr-fr/product/WA200012036) en environ cinq minutes.
@@ -88,7 +88,7 @@ Le détail des fonctions côté employeur, la gestion multi-sites et le comparat
 La grille est publique :
 
 - **Premier mois offert**, jusqu'à 50 collaborateurs, sans carte bancaire.
-- **3 € HT par collaborateur et par mois** ensuite (tarif promotionnel, au lieu de 5 € HT), engagement trimestriel, tout inclus.
+- **Dès 149 € HT par mois pour toute l'entreprise** ensuite, engagement trimestriel, tous sites et toutes fonctionnalités inclus.
 - **Offre Entreprise** sur devis pour les organisations multi-entités (API, intégrations RH, SLA).
 
 Voir les [tarifs](/fr/pricing/) ou estimer vos économies avec le [simulateur](/fr/blog/calculateur-economies-covoiturage-entreprise-co2-roi-2026/).

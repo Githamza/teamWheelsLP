@@ -141,7 +141,7 @@ image_and_content_blocks:
     content: |
       The two don't compete: it's the same corporate carpooling software, deployed two ways.
 
-      **Standard TeamWheels** suits most employers: the app installs in your Microsoft 365 tenant under the TeamWheels name, with your sites, your matching rules and your commuter-benefit policy. Five minutes to install, a free first month, a per-employee price.
+      **Standard TeamWheels** suits most employers: the app installs in your Microsoft 365 tenant under the TeamWheels name, with your sites, your matching rules and your commuter-benefit policy. Five minutes to install, a free first month, one monthly plan for the whole company.
 
       **The white-label version** is for large companies, campuses, hospitals and business parks that want their teams to carpool under their own name. Set up in a few days, priced on quote.
 
@@ -173,7 +173,7 @@ faq:
   - question: "How is employee data secured?"
     answer: "Authentication runs through Microsoft Entra ID (formerly Azure AD) single sign-on with your employees' existing Microsoft 365 accounts, so there are no extra passwords. Data is hosted in the EU, and the platform is GDPR compliant with privacy by design."
   - question: "What does corporate carpooling software cost?"
-    answer: "TeamWheels offers the first month free, then transparent per-seat pricing from 3€ per seat per month excl. VAT (promo price, down from 5€) on a quarterly commitment. Most organizations reach positive ROI within the first quarter through parking-cost savings alone."
+    answer: "TeamWheels offers the first month free, then one plan for the whole company, from €149 per month excl. VAT for up to 99 users, all sites included, on a quarterly commitment. Most organizations reach positive ROI within the first quarter through parking-cost savings alone."
   - question: "Which countries does TeamWheels support?"
     answer: "TeamWheels is available across Europe and North America: any organization on Microsoft 365 can install it from the Microsoft Teams Store. Companies in the USA, UK, and Canada run it today, the app is localized for France, Belgium, the Netherlands, Germany and Spain, and France gets full support for the Forfait Mobilités Durables."
   - question: "How do I choose the best carpool management software?"

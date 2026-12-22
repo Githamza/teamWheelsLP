@@ -1,7 +1,7 @@
 {{- /*
   Renders a Hugo page as plain markdown for agents (Accept: text/markdown).
   Handles the structured frontmatter patterns used across the TeamWheels site:
-  banner, image_and_content_blocks, fun_facts, work_process, pricing_card,
+  banner, image_and_content_blocks, fun_facts, work_process, pricing_plans,
   testimonials, contact / contact_info / services, call_to_action, plus any
   raw body markdown (blog posts).
 */ -}}
@@ -135,25 +135,33 @@ date: {{ .Format "2006-01-02" }}
 
 {{ end -}}
 {{- end -}}
-{{- with .Params.pricing_card }}
-{{ range . -}}
-### {{ .name | plainify }} — {{ .currency }}{{ .price }}
+{{- with .Params.pricing_trial }}
+### {{ .title | plainify }}
 
-{{ with .content }}{{ . | plainify }}
+{{ .content | plainify }}
 
-{{ end -}}
-{{ with .features }}{{ trim . " \n\t" }}
+- **{{ .btn_label | plainify }}** → {{ .btn_link | absLangURL }}
 
 {{ end -}}
-{{- $ctas := slice -}}
-{{- if and .free_trial_btn_label .free_trial_btn_link }}{{ $ctas = $ctas | append (dict "label" .free_trial_btn_label "link" .free_trial_btn_link) }}{{ end -}}
-{{- if and .buy_now_btn_label .buy_now_btn_link }}{{ $ctas = $ctas | append (dict "label" .buy_now_btn_label "link" .buy_now_btn_link) }}{{ end -}}
-{{- with $ctas }}{{ range . -}}
-- **{{ .label | plainify | strings.TrimRight "→ " }}** → {{ .link | absLangURL }}
-{{ end }}
+{{- with .Params.pricing_plans }}
+{{- $plans := . }}
+{{ range partial "pricing/tiers.html" $p -}}
+### {{ .range }} — {{ .price }}{{ with .unit }} {{ . }}{{ end }}
+
+{{ if eq .id "enterprise" }}{{ trim $plans.enterprise.features " \n\t" }}
+
+- **{{ $plans.enterprise.btn_label | plainify }}** → {{ $plans.btn_link | absLangURL }}
+{{- else }}- **{{ $plans.btn_label | plainify }}** → {{ $plans.btn_link | absLangURL }}
+{{- end }}
+
 {{ end -}}
+{{ .note | plainify }}
+
+### {{ .included_title | plainify }}
+
+{{ trim .included " \n\t" }}
+
 {{ end -}}
-{{- end -}}
 
 {{- /* ─── Pricing calculator CTAs ─── */ -}}
 {{- with .Params.pricing_calculator_cta }}

@@ -226,3 +226,19 @@
 
 - id: hero_how_it_works
   translation: Bekijk hoe het werkt
+
+# Pricing cards (amounts and ranges come from data/pricing.yaml)
+- id: pricing_thousands_separator
+  translation: "."
+- id: pricing_range_upto
+  translation: "Tot en met {{ .Max }} gebruikers"
+- id: pricing_range_between
+  translation: "{{ .Min }} tot en met {{ .Max }} gebruikers"
+- id: pricing_range_from
+  translation: "{{ .Min }} gebruikers of meer"
+- id: pricing_custom
+  translation: "Op maat"
+- id: pricing_amount
+  translation: "€\u00a0{{ .Amount }}"
+- id: pricing_unit
+  translation: "per maand, excl. btw"

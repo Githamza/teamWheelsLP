@@ -1,7 +1,7 @@
 ---
 title: "TeamWheels | Le covoiturage de vos salariés dans Microsoft Teams"
 seoTitle: "TeamWheels : le covoiturage de vos salariés dans Microsoft Teams"
-description: "TeamWheels met en relation vos salariés qui font le même trajet, directement dans Microsoft Teams et Copilot : rien à installer, justificatifs FMD, 3 € HT par collaborateur."
+description: "TeamWheels met en relation vos salariés qui font le même trajet, directement dans Microsoft Teams et Copilot : rien à installer, justificatifs FMD, dès 149 € HT par mois."
 # accueil = marque « TeamWheels » + positionnement Teams (décision du 04/11/2026).
 # La requête tête « covoiturage (en) entreprise » est cédée à l'URL pilier
 # blog/covoiturage-entreprise-guide-2026 pour supprimer la cannibalisation

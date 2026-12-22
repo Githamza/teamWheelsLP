@@ -1,74 +1,51 @@
 ---
 title: "Tarifs covoiturage entreprise | TeamWheels"
-description: "Tarification simple pour votre application rideshare & commute dans Microsoft Teams : premier mois offert, puis 3 € HT/collaborateur/mois au lieu de 5 € HT (offre promo), engagement trimestriel, tout inclus."
+description: "Covoiturage d'entreprise dans Microsoft Teams : premier mois offert, puis dès 149 € HT par mois pour toute l'entreprise. Tous sites inclus, engagement trimestriel."
 draft: false
 layout: "pricing"
 keywords: "tarifs covoiturage entreprise, prix BlaBlaCar entreprise, coût Uber pour salariés, prix application Microsoft Teams covoiturage, tarif ridesharing entreprise, coût programme commute, abonnement covoiturage entreprise, prix plateforme covoiturage, forfait mobilité durable covoiturage, tarif autopartage entreprise"
 
 # pricing
 pricing:
-  subtitle: "Tarification simple et transparente"
-  title: "Un seul prix, toutes les fonctionnalités"
+  subtitle: "Un forfait mensuel pour toute l'entreprise, tous sites inclus"
+  title: "Choisissez selon votre nombre d'utilisateurs"
 
-# pricing cards
-pricing_card:
-  - name: "Premier mois offert"
-    currency: ""
-    price: "0€"
-    populer: false
-    content: "Un mois pour tester TeamWheels gratuitement, sans carte bancaire"
-    buy_now_btn_link: ""
-    buy_now_btn_label: ""
-    free_trial_btn_link: "contact"
-    free_trial_btn_label: "Profiter du mois offert"
-    teams_install: true   # "Add to Microsoft Teams" button (params teams_app) replaces the trial link
-    features: |
-      * Application Teams complète
-      * Bot conversationnel
-      * Dashboard administrateur
-      * Jusqu'à 50 collaborateurs
-      * Support par email
-      * Sans carte bancaire
+# free first month, full-width banner above the cards
+pricing_trial:
+  title: "Premier mois offert"
+  content: "Un mois pour tester TeamWheels gratuitement, jusqu'à 50 collaborateurs, sans carte bancaire"
+  btn_link: "contact"
+  btn_label: "Profiter du mois offert"
+  teams_install: true   # "Add to Microsoft Teams" button (params teams_app) replaces the link above
 
-  - name: "TeamWheels"
-    currency: ""
-    old_price: "5€ HT /collaborateur /mois"
-    price: "3€ HT /collaborateur /mois"
-    promo_label: "Offre promo : -40 %"
-    promo_note: "Offre exclusive à durée limitée"
-    populer: true
-    content: "Le covoiturage professionnel, simple et efficace"
-    buy_now_btn_link: "contact"
-    buy_now_btn_label: "Commencer maintenant"
-    free_trial_btn_link: ""
-    free_trial_btn_label: ""
+# pricing cards: one per tier of data/pricing.yaml (ranges and prices live there)
+pricing_plans:
+  btn_link: "contact"
+  btn_label: "Commencer maintenant"
+  enterprise:
+    name: "Entreprise"
+    btn_label: "Nous contacter"
     features: |
-      * **Tout ce qui est inclus dans le mois offert, plus :**
-      * Collaborateurs illimités
-      * Suivi impact CO₂ en temps réel
-      * Justificatifs FMD automatiques
-      * SSO Azure AD inclus
-      * Statistiques avancées
-      * Support prioritaire
-      * Données hébergées en Europe
-
-  - name: "Entreprise"
-    currency: ""
-    price: "Sur mesure"
-    populer: false
-    content: "Pour les grandes organisations avec des besoins spécifiques"
-    buy_now_btn_link: "contact"
-    buy_now_btn_label: "Nous contacter"
-    free_trial_btn_link: ""
-    free_trial_btn_label: ""
-    features: |
-      * **Tout de TeamWheels, plus :**
-      * Multi-sites / Multi-entités
+      * **Tout le contenu des autres forfaits, plus :**
+      * Multi-entités
       * API & Intégrations RH
       * SLA garanti
       * Account manager dédié
       * Onboarding personnalisé
       * Rapports RSE sur mesure
+  note: "Seuls les salariés inscrits sur TeamWheels sont comptés. Toutes les fonctionnalités et tous vos sites sont inclus. Engagement trimestriel."
+  included_title: "Inclus dans tous les forfaits"
+  included: |
+    * Tous vos sites inclus
+    * Application Teams complète
+    * Bot conversationnel
+    * Dashboard administrateur
+    * Suivi impact CO₂ en temps réel
+    * Justificatifs FMD automatiques
+    * SSO Azure AD inclus
+    * Statistiques avancées
+    * Support prioritaire
+    * Données hébergées en Europe
 
 # FAQ
 faq:
@@ -86,7 +63,16 @@ faq:
       content: "Installez TeamWheels depuis le [Microsoft Teams Store](https://teams.microsoft.com/l/app/1e3c893b-b545-49ed-a249-1c7a25b0fa46) : le premier mois offert démarre immédiatement, sans appel commercial. Vous bénéficiez d'un mois d'accès complet, sans carte bancaire. À la fin de ce mois, vous décidez librement si vous souhaitez continuer : après le premier mois offert, l'abonnement est souscrit avec un engagement trimestriel."
 
     - title: "Y a-t-il un nombre minimum de collaborateurs ?"
-      content: "Non, TeamWheels s'adapte à toutes les tailles d'entreprise. Que vous soyez 10 ou 10 000, le prix reste le même : 3 € HT/collaborateur/mois (tarif promo, au lieu de 5 € HT)."
+      content: "Non. Le premier forfait, à 149 € HT par mois, couvre jusqu'à 99 utilisateurs."
+
+    - title: "Qui est compté comme utilisateur ?"
+      content: "Seuls les salariés inscrits sur TeamWheels. Ceux qui ne s'inscrivent pas ne comptent pas, même si l'application est installée sur leur compte Teams."
+
+    - title: "Et si nous avons plusieurs sites ?"
+      content: "Tous vos sites sont inclus dans le même forfait. Par exemple, une entreprise de trois sites et 80 utilisateurs au total paie 149 € HT par mois."
+
+    - title: "Que se passe-t-il si nous dépassons notre palier ?"
+      content: "Le service continue normalement. Le forfait est ajusté au renouvellement trimestriel, jamais en cours de trimestre."
 
     - title: "Comment résilier mon abonnement ?"
       content: "Après le premier mois offert, l'abonnement est souscrit avec un engagement trimestriel : il peut être résilié à la fin de chaque trimestre. Vos données sont ensuite supprimées conformément au RGPD."

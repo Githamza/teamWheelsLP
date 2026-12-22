@@ -2,7 +2,7 @@
 title: "Covoiturage en entreprise : le guide complet 2026"
 translationKey: "corporate-carpooling-guide-2026"
 date: 2026-04-29
-lastmod: 2026-11-04
+lastmod: 2026-12-22
 draft: false
 description: "Covoiturage en entreprise : FMD, assurance et accident de trajet, coûts, choix de l'outil et mise en place en 5 étapes. Le guide 2026 pour RH, DAF et RSE."
 image: "images/blog/corporate-carpooling.jpg"
@@ -31,7 +31,7 @@ faq:
   - question: "L'employeur peut-il obliger ses salariés à covoiturer ?"
     answer: "Non. Le salarié choisit son mode de transport pour venir travailler : le covoiturage reste une démarche volontaire. L'employeur peut en revanche l'encourager, l'organiser avec un outil d'appariement, réserver des places de parking aux covoitureurs et le financer par le forfait mobilités durables."
   - question: "Combien coûte le covoiturage en entreprise pour l'employeur ?"
-    answer: "Trois postes : l'outil (de 0 € pour un tableur à quelques euros par salarié et par mois ; TeamWheels coûte 3 € HT par collaborateur et par mois en tarif promotionnel), le forfait mobilités durables s'il est versé (facultatif, exonéré jusqu'à 600 € par salarié et par an) et le temps d'animation RH. Pour 200 collaborateurs, l'outil TeamWheels revient à 7 200 € HT par an, avant les économies de parking et d'indemnités kilométriques."
+    answer: "Trois postes : l'outil (de 0 € pour un tableur à un abonnement mensuel ; TeamWheels coûte 149 € HT par mois jusqu'à 99 utilisateurs et 290 € HT de 100 à 299, tous sites inclus), le forfait mobilités durables s'il est versé (facultatif, exonéré jusqu'à 600 € par salarié et par an) et le temps d'animation RH. Pour 200 collaborateurs, l'outil TeamWheels revient au plus à 3 480 € HT par an, si tous s'inscrivent, avant les économies de parking et d'indemnités kilométriques."
   - question: "Quel outil de covoiturage choisir pour son entreprise ?"
     answer: "Le critère décisif est l'adoption : un outil de covoiturage entreprise que les salariés doivent télécharger et ouvrir séparément dépasse rarement 18 % de participation. Privilégiez une solution intégrée aux outils déjà utilisés au quotidien (Microsoft Teams), avec un appariement automatique par trajet, horaires et site, des justificatifs FMD générés automatiquement et un reporting CO₂ exploitable pour la CSRD."
   - question: "Combien de temps faut-il pour lancer un programme de covoiturage en entreprise ?"
@@ -87,7 +87,7 @@ howto:
 | Karos (reprise de BlaBlaCar Daily) | Application grand public, réseau ouvert | Tous les utilisateurs de l'application | Oui | Preuves de trajets via l'opérateur | Non communiqué |
 | Comovee | Plateforme dédiée entreprise | Collègues de l'organisation | Oui (web, mobile) | Selon offre | Sur devis |
 | Un 7ème SenS | Progiciel de covoiturage d'entreprise | Collègues de l'organisation | Oui (web, mobile) | Inscrit au registre de preuve de covoiturage | Non communiqué |
-| **TeamWheels** | **Application Microsoft Teams** | **Collègues de l'organisation** | **Non, dans Teams (SSO Entra ID)** | **Relevés mensuels par salarié, exportables pour la paie** | **3 € HT par collaborateur et par mois (promo)** |
+| **TeamWheels** | **Application Microsoft Teams** | **Collègues de l'organisation** | **Non, dans Teams (SSO Entra ID)** | **Relevés mensuels par salarié, exportables pour la paie** | **Dès 149 € HT par mois pour toute l'entreprise** |
 
 *Informations publiques des éditeurs au 3 novembre 2026. Vérifiez les conditions en vigueur auprès de chaque fournisseur. Comparatif détaillé : [alternative à BlaBlaCar Daily et Karos](/fr/alternative-blablacar-daily-karos-entreprises/) et [alternative à Oxycar](/fr/alternative-oxycar/).*
 
@@ -299,11 +299,11 @@ Un programme de covoiturage coûte peu à l'employeur, et la plupart des postes 
 
 | Poste | Ordre de grandeur | À savoir |
 |---|---|---|
-| **L'outil** | De 0 € (tableur et attestations) à quelques euros par salarié et par mois | TeamWheels : 3 € HT par collaborateur et par mois (tarif promotionnel, au lieu de 5 € HT), premier mois offert. La plupart des éditeurs ne publient pas de grille. |
+| **L'outil** | De 0 € (tableur et attestations) à un abonnement mensuel | TeamWheels : premier mois offert, puis un forfait par entreprise, dès 149 € HT par mois jusqu'à 99 utilisateurs, tous sites inclus. La plupart des éditeurs ne publient pas de grille. |
 | **Le forfait mobilités durables** | Montant libre, exonéré jusqu'à 600 € par salarié et par an (900 € en cumul avec l'abonnement transport) | Facultatif. Fixé par accord d'entreprise ou décision unilatérale. Voir le [guide FMD](/fr/forfait-mobilites-durables-covoiturage/). |
 | **Le temps RH** | Deux à quatre jours pour le lancement, puis quelques heures par mois | Réduit si l'appariement, les relevés et le reporting sont automatisés. |
 
-**Exemple : un site de 200 salariés.** L'outil TeamWheels revient à 3 € × 200 × 12 = **7 200 € HT par an**. Si 40 covoitureurs reçoivent un FMD de 300 € par an, l'enveloppe FMD est de 12 000 €, sans cotisations sociales. En face : les places de parking que vous n'avez plus à louer ou à construire, les indemnités kilométriques évitées sur les déplacements professionnels partagés et le CO₂ du poste 7 de votre bilan GES.
+**Exemple : un site de 200 salariés.** Si les 200 salariés s'inscrivent, l'outil TeamWheels revient à 290 € × 12 = **3 480 € HT par an** ; jusqu'à 99 utilisateurs inscrits, à 149 € × 12 = 1 788 € HT. Si 40 covoitureurs reçoivent un FMD de 300 € par an, l'enveloppe FMD est de 12 000 €, sans cotisations sociales. En face : les places de parking que vous n'avez plus à louer ou à construire, les indemnités kilométriques évitées sur les déplacements professionnels partagés et le CO₂ du poste 7 de votre bilan GES.
 
 **Faites le calcul avec vos chiffres** : effectif, distance moyenne et part de covoitureurs dans le [simulateur d'économies, de CO₂ et de ROI du covoiturage](/fr/blog/calculateur-economies-covoiturage-entreprise-co2-roi-2026/).
 
@@ -386,7 +386,7 @@ Non. Le salarié choisit son mode de transport pour venir travailler : le covoit
 
 ### Combien coûte le covoiturage en entreprise pour l'employeur ?
 
-Trois postes : l'outil (de 0 € pour un tableur à quelques euros par salarié et par mois ; TeamWheels coûte 3 € HT par collaborateur et par mois en tarif promotionnel), le forfait mobilités durables s'il est versé (facultatif, exonéré jusqu'à 600 € par salarié et par an) et le temps d'animation RH. Pour 200 collaborateurs, l'outil TeamWheels revient à 7 200 € HT par an, avant les économies de parking et d'indemnités kilométriques.
+Trois postes : l'outil (de 0 € pour un tableur à un abonnement mensuel ; TeamWheels coûte 149 € HT par mois jusqu'à 99 utilisateurs et 290 € HT de 100 à 299, tous sites inclus), le forfait mobilités durables s'il est versé (facultatif, exonéré jusqu'à 600 € par salarié et par an) et le temps d'animation RH. Pour 200 collaborateurs, l'outil TeamWheels revient au plus à 3 480 € HT par an, si tous s'inscrivent, avant les économies de parking et d'indemnités kilométriques.
 
 ### Qu'est-ce que le covoiturage domicile-travail en entreprise ?
 

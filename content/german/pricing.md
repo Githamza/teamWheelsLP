@@ -1,74 +1,51 @@
 ---
 title: "Preise für Fahrgemeinschaften im Unternehmen | TeamWheels"
-description: "Transparente Preise für Ihr Fahrgemeinschaftsprogramm in Microsoft Teams: erster Monat kostenlos, danach 3 € pro Nutzer/Monat zzgl. MwSt. (Aktion statt 5 €) mit vierteljährlicher Mindestlaufzeit – alle Funktionen."
+description: "Fahrgemeinschaften in Microsoft Teams: erster Monat kostenlos, danach ab 149 € pro Monat zzgl. MwSt. für Ihr ganzes Unternehmen. Alle Standorte inklusive."
 draft: false
 layout: "pricing"
 keywords: "Fahrgemeinschafts-App Preise, Kosten Fahrgemeinschaft Software, Mitfahrgelegenheit für Mitarbeiter Kosten, BlaBlaCar für Unternehmen Preise, Microsoft Teams App Preise, betriebliches Mobilitätsmanagement Kosten, Pendlermanagement Software Preis, Fahrgemeinschaftsprogramm Kosten, Corporate Carpooling Preise, Pendler-App Preise"
 
 # pricing
 pricing:
-  subtitle: "Transparente Preise für jedes Unternehmen"
-  title: "Ein Preis – alle Funktionen für das Pendlermanagement inklusive"
+  subtitle: "Ein Monatstarif für Ihr ganzes Unternehmen, alle Standorte inklusive"
+  title: "Wählen Sie nach Anzahl der Nutzer"
 
-# pricing cards
-pricing_card:
-  - name: "Erster Monat kostenlos"
-    currency: ""
-    price: "0 €"
-    populer: false
-    content: "Ein Monat, um Ihr Fahrgemeinschaftsprogramm kostenlos zu testen – ohne Kreditkarte"
-    buy_now_btn_link: ""
-    buy_now_btn_label: ""
-    free_trial_btn_link: "contact"
-    free_trial_btn_label: "Ersten Monat kostenlos starten"
-    teams_install: true   # "Add to Microsoft Teams" button (params teams_app) replaces the trial link
-    features: |
-      * Vollständige Microsoft Teams Anwendung
-      * Konversations-Bot für das Fahrten-Matching
-      * Admin-Dashboard mit CO₂-Erfassung
-      * Bis zu 50 Mitarbeitende
-      * Support per E-Mail
-      * Keine Kreditkarte erforderlich
+# free first month, full-width banner above the cards
+pricing_trial:
+  title: "Erster Monat kostenlos"
+  content: "Ein Monat, um Ihr Fahrgemeinschaftsprogramm kostenlos zu testen – für bis zu 50 Mitarbeitende, ohne Kreditkarte"
+  btn_link: "contact"
+  btn_label: "Ersten Monat kostenlos starten"
+  teams_install: true   # "Add to Microsoft Teams" button (params teams_app) replaces the link above
 
-  - name: "TeamWheels"
-    currency: ""
-    old_price: "5 € pro Nutzer/Monat zzgl. MwSt."
-    price: "3 € pro Nutzer/Monat zzgl. MwSt."
-    promo_label: "Aktion: 40 % Rabatt"
-    promo_note: "Exklusives, zeitlich begrenztes Angebot"
-    populer: true
-    content: "Komplettlösung für Fahrgemeinschaften und Pendlermanagement"
-    buy_now_btn_link: "contact"
-    buy_now_btn_label: "Jetzt starten"
-    free_trial_btn_link: ""
-    free_trial_btn_label: ""
+# pricing cards: one per tier of data/pricing.yaml (ranges and prices live there)
+pricing_plans:
+  btn_link: "contact"
+  btn_label: "Jetzt starten"
+  enterprise:
+    name: "Enterprise"
+    btn_label: "Kontakt aufnehmen"
     features: |
-      * **Alles aus dem kostenlosen ersten Monat, plus:**
-      * Unbegrenzte Anzahl an Mitarbeitenden
-      * Echtzeit-Erfassung der Scope-3-Emissionen im Pendelverkehr
-      * Automatische Mobilitäts- und ESG-Berichte
-      * SSO über Azure AD / Entra ID inklusive
-      * Erweiterte Auswertungen zur Beteiligung
-      * Priorisierter Support
-      * DSGVO-konformes Datenhosting
-
-  - name: "Enterprise"
-    currency: ""
-    price: "Individuell"
-    populer: false
-    content: "Für große Organisationen mit komplexen Mobilitätsanforderungen"
-    buy_now_btn_link: "contact"
-    buy_now_btn_label: "Kontakt aufnehmen"
-    free_trial_btn_link: ""
-    free_trial_btn_label: ""
-    features: |
-      * **Alles aus TeamWheels, plus:**
-      * Unterstützung mehrerer Standorte / Gesellschaften
+      * **Alles aus den anderen Tarifen, plus:**
+      * Unterstützung mehrerer Gesellschaften
       * API- und HR-System-Integrationen
       * Garantiertes SLA
       * Persönlicher Account Manager
       * Individuelles Onboarding & Schulungen
       * Individuelle CSR- und Scope-3-Berichte
+  note: "Gezählt werden nur Mitarbeitende, die bei TeamWheels registriert sind. Alle Funktionen und alle Ihre Standorte sind inklusive. Vierteljährliche Mindestlaufzeit."
+  included_title: "In allen Tarifen enthalten"
+  included: |
+    * Alle Ihre Standorte inklusive
+    * Vollständige Microsoft Teams Anwendung
+    * Konversations-Bot für das Fahrten-Matching
+    * Admin-Dashboard
+    * Echtzeit-Erfassung der Scope-3-Emissionen im Pendelverkehr
+    * Automatische Mobilitäts- und ESG-Berichte
+    * SSO über Azure AD / Entra ID inklusive
+    * Erweiterte Auswertungen zur Beteiligung
+    * Priorisierter Support
+    * DSGVO-konformes Datenhosting
 
 # FAQ
 faq:
@@ -86,7 +63,16 @@ faq:
       content: "Installieren Sie TeamWheels aus dem [Microsoft Teams Store](https://teams.microsoft.com/l/app/1e3c893b-b545-49ed-a249-1c7a25b0fa46) – der kostenlose erste Monat startet sofort, ganz ohne Vertriebsgespräch. Sie erhalten einen Monat lang vollen Zugriff auf TeamWheels für bis zu 50 Mitarbeitende – ohne Kreditkarte. Führen Sie das Fahrgemeinschaftsprogramm in Microsoft Teams ein und messen Sie Akzeptanz und CO₂-Wirkung, bevor Sie sich entscheiden. Nach dem kostenlosen ersten Monat läuft das Abonnement mit vierteljährlicher Mindestlaufzeit."
 
     - title: "Gibt es eine Mindestanzahl an Mitarbeitenden?"
-      content: "Nein. TeamWheels passt sich Organisationen jeder Größe an – von 10 bis über 10.000 Mitarbeitenden. Der Preis bleibt konstant bei 3 € pro Nutzer/Monat zzgl. MwSt. (Aktionspreis statt 5 €). Unternehmen in Europa und Nordamerika profitieren alle vom selben Pauschalpreis."
+      content: "Nein. Der erste Tarif für 149 € pro Monat zzgl. MwSt. gilt für bis zu 99 Nutzer."
+
+    - title: "Wer zählt als Nutzer?"
+      content: "Nur Mitarbeitende, die bei TeamWheels registriert sind. Wer sich nicht registriert, wird nicht gezählt, auch wenn die App im jeweiligen Teams-Konto installiert ist."
+
+    - title: "Was gilt bei mehreren Standorten?"
+      content: "Alle Ihre Standorte sind im selben Tarif enthalten. Ein Unternehmen mit drei Standorten und insgesamt 80 Nutzern zahlt zum Beispiel 149 € pro Monat zzgl. MwSt."
+
+    - title: "Was passiert, wenn wir unsere Tarifstufe überschreiten?"
+      content: "Der Dienst läuft ganz normal weiter. Der Tarif wird bei der vierteljährlichen Verlängerung angepasst, nie während eines laufenden Quartals."
 
     - title: "Wie kann ich mein Abonnement kündigen?"
       content: "Nach dem kostenlosen ersten Monat wird das Abonnement mit vierteljährlicher Mindestlaufzeit abgeschlossen: Es kann zum Ende jedes Quartals gekündigt werden. Die Daten Ihrer Mitarbeitenden werden anschließend DSGVO-konform gelöscht."

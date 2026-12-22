@@ -7,7 +7,7 @@ description: "Carpoolapp voor bedrijven in Microsoft Teams: automatische ritmatc
 slug: "carpoolen-voor-bedrijven"
 keywords: "carpoolapp voor bedrijven, carpool app, carpoolsoftware, carpoolplatform, carpoolapp werkgever, carpool Microsoft Teams"
 layout: "benefits"
-lastmod: 2026-11-01
+lastmod: 2026-12-22
 draft: false
 
 banner:
@@ -151,10 +151,12 @@ image_and_content_blocks:
       | Formule | Prijs | Inbegrepen |
       |---|---|---|
       | **Eerste maand gratis** | € 0 de eerste maand | Volledige Teams-app, chatbot, beheerdersdashboard, tot 50 medewerkers, geen kredietkaart nodig |
-      | **TeamWheels** | **€ 3 per medewerker per maand excl. btw** (promotie, in plaats van € 5) | Onbeperkt aantal medewerkers, realtime opvolging van de CO₂-impact, overzicht van de gedeelde ritten, single sign-on met Microsoft Entra ID, uitgebreide statistieken, prioritaire support, gegevens gehost in Europa |
-      | **Enterprise** | Op maat | Meerdere vestigingen en entiteiten, API en HR-integraties, gegarandeerde SLA, vaste accountmanager, onboarding op maat, duurzaamheidsrapporten op maat |
+      | **Tot en met 99 gebruikers** | **€ 149 per maand excl. btw** | Al uw vestigingen, realtime opvolging van de CO₂-impact, overzicht van de gedeelde ritten, single sign-on met Microsoft Entra ID, uitgebreide statistieken, prioritaire support, gegevens gehost in Europa |
+      | **100 tot en met 299 gebruikers** | **€ 290 per maand excl. btw** | Dezelfde functies, al uw vestigingen |
+      | **300 tot en met 999 gebruikers** | **€ 590 per maand excl. btw** | Dezelfde functies, al uw vestigingen |
+      | **Enterprise**, 1.000 gebruikers of meer | Op maat | Meerdere entiteiten, API en HR-integraties, gegarandeerde SLA, vaste accountmanager, onboarding op maat, duurzaamheidsrapporten op maat |
 
-      Dezelfde prijs voor 10 of 10.000 medewerkers: € 3 excl. btw (promotie, in plaats van € 5) per medewerker per maand, maandelijks of jaarlijks gefactureerd, met een looptijd van telkens drie maanden na de gratis eerste maand.
+      De prijs geldt voor uw hele bedrijf, alle vestigingen inbegrepen. Alleen medewerkers die zich bij TeamWheels hebben geregistreerd, tellen mee. U wordt maandelijks of jaarlijks gefactureerd, met een looptijd van telkens drie maanden na de gratis eerste maand.
 
       Alle details over de formules en de facturatie vindt u op de pagina [prijzen →](/nl-be/prijzen/)
     button:
@@ -168,7 +170,7 @@ image_and_content_blocks:
     content: |
       Het gaat om dezelfde carpoolsoftware, op twee manieren uitgerold.
 
-      **TeamWheels standaard** past voor de meeste werkgevers: de app wordt onder de naam TeamWheels in uw Microsoft 365-tenant geïnstalleerd, met uw vestigingen en uw regels voor de matching. Vijf minuten installatie, een gratis eerste maand en een prijs per medewerker.
+      **TeamWheels standaard** past voor de meeste werkgevers: de app wordt onder de naam TeamWheels in uw Microsoft 365-tenant geïnstalleerd, met uw vestigingen en uw regels voor de matching. Vijf minuten installatie, een gratis eerste maand en één maandprijs voor uw hele bedrijf.
 
       **De white-labelversie** is bedoeld voor grote bedrijven, campussen, ziekenhuizen en bedrijventerreinen die hun medewerkers onder hun eigen naam willen laten carpoolen. Opstart in enkele dagen, prijs op offerte.
 
@@ -197,7 +199,7 @@ faq:
   - question: "Hoelang duurt de uitrol?"
     answer: "De installatie duurt ongeveer 5 minuten: een Teams-beheerder voegt TeamWheels vanuit Microsoft AppSource toe aan uw Microsoft 365-tenant, geeft toestemming via Microsoft Entra ID en voert uw vestigingen in. Geen IT-project, geen infrastructuur, geen app om te downloaden. Reken daarna op een pilot van twee tot vier weken met 20 tot 50 vrijwilligers voor u het programma breed uitrolt."
   - question: "Wat kost een carpool app voor bedrijven?"
-    answer: "Bij TeamWheels is de eerste maand gratis voor maximaal 50 medewerkers, daarna € 3 per medewerker per maand excl. btw (promotie, in plaats van € 5) met een looptijd van telkens drie maanden, alles inbegrepen: chatbot, matching, overzicht van de gedeelde ritten, CO₂-rapportering, single sign-on en prioritaire support. Grote organisaties met meerdere vestigingen krijgen een Enterprise-formule op maat. Details op de pagina [prijzen](/nl-be/prijzen/)."
+    answer: "Bij TeamWheels is de eerste maand gratis voor maximaal 50 medewerkers, daarna betaalt u één prijs voor uw hele bedrijf: € 149 per maand excl. btw tot en met 99 gebruikers, € 290 tot en met 299 gebruikers en € 590 tot en met 999 gebruikers, met een looptijd van telkens drie maanden. Alle vestigingen en functies zijn inbegrepen: chatbot, matching, overzicht van de gedeelde ritten, CO₂-rapportering, single sign-on en prioritaire support. Vanaf 1.000 gebruikers krijgt u een Enterprise-formule op maat. Details op de pagina [prijzen](/nl-be/prijzen/)."
   - question: "Is het carpoolplatform beschikbaar in white label?"
     answer: "Ja. TeamWheels kan in white label in uw eigen Microsoft 365-tenant worden uitgerold, onder uw merk en volgens uw IT-beleid. Medewerkers melden zich aan met hun bestaande werkaccount via single sign-on met Microsoft Entra ID: geen aparte accounts om aan te maken."
   - question: "Hoe zijn de gegevens van medewerkers beveiligd?"

@@ -1,0 +1,26 @@
+{{- /*
+  Returns the pricing tiers of data/pricing.yaml with their labels in the
+  current language: a slice of dicts (id, range, price, unit). `unit` is empty
+  for the tier priced on quote.
+*/ -}}
+{{- $sep := i18n "pricing_thousands_separator" -}}
+{{- $tiers := slice -}}
+{{- range hugo.Data.pricing.tiers -}}
+  {{- $min := lang.FormatNumberCustom 0 .min (printf "- . %s" $sep) -}}
+  {{- $range := "" -}}
+  {{- if not .max -}}
+    {{- $range = i18n "pricing_range_from" (dict "Min" $min) -}}
+  {{- else if le .min 1 -}}
+    {{- $range = i18n "pricing_range_upto" (dict "Max" .max) -}}
+  {{- else -}}
+    {{- $range = i18n "pricing_range_between" (dict "Min" $min "Max" .max) -}}
+  {{- end -}}
+  {{- $price := i18n "pricing_custom" -}}
+  {{- $unit := "" -}}
+  {{- with .price -}}
+    {{- $price = i18n "pricing_amount" (dict "Amount" .) -}}
+    {{- $unit = i18n "pricing_unit" -}}
+  {{- end -}}
+  {{- $tiers = $tiers | append (dict "id" .id "range" $range "price" $price "unit" $unit) -}}
+{{- end -}}
+{{- return $tiers -}}

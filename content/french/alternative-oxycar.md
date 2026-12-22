@@ -4,7 +4,7 @@ seoTitle: "Alternative à Oxycar pour le covoiturage entreprise"
 description: "Oxycar a été liquidé en 2023. Comparatif TeamWheels et Oxycar, migration en quatre étapes et FAQ pour relancer un covoiturage salariés dans Microsoft Teams."
 slug: "alternative-oxycar"
 date: 2026-11-03
-lastmod: 2026-11-03
+lastmod: 2026-12-22
 draft: false
 layout: "pillar"
 keywords: ["alternative oxycar", "oxycar", "oxycar covoiturage", "oxycar liquidation", "covoiturage entreprise microsoft teams", "logiciel covoiturage entreprise"]
@@ -25,7 +25,7 @@ faq:
   - question: "Peut-on récupérer l'historique des trajets Oxycar ?"
     answer: "Nous ne savons pas si des données Oxycar restent accessibles : la procédure est close depuis novembre 2023. Vérifiez ce que vous avez archivé de votre côté (relevés, attestations FMD), car les justificatifs du forfait mobilités durables doivent être conservés au moins trois ans."
   - question: "Combien coûte TeamWheels ?"
-    answer: "3 € HT par collaborateur et par mois (tarif promotionnel, au lieu de 5 € HT), justificatifs FMD et reporting CO₂ inclus. Le premier mois est offert, puis l'abonnement est souscrit avec un engagement trimestriel."
+    answer: "Un forfait mensuel par entreprise, dès 149 € HT par mois jusqu'à 99 utilisateurs. Tous les sites, les justificatifs FMD et le reporting CO₂ sont inclus. Le premier mois est offert, puis l'abonnement est souscrit avec un engagement trimestriel."
 ---
 
 **L'essentiel :** Oxycar, plateforme alsacienne de covoiturage entre salariés, a été placée en liquidation judiciaire en mai 2023 et la procédure a été close en novembre 2023. Si votre entreprise ou votre zone d'activité utilisait Oxycar, ou si vous cherchez aujourd'hui le même type d'outil, cette page compare Oxycar et TeamWheels et explique comment relancer un programme de covoiturage en quelques semaines.
@@ -55,7 +55,7 @@ Les informations sur Oxycar sont celles publiées avant sa liquidation. Quand un
 | **Justificatifs FMD** | Non communiqué | Relevé mensuel par salarié, exportable pour la paie |
 | **Reporting** | Non communiqué | Participation, trajets, CO₂ évité (scope 3, catégorie 7), places de parking libérées |
 | **Données** | Non communiqué | Dans votre tenant Microsoft 365, hébergées en Europe, RGPD |
-| **Tarif** | Non communiqué | 3 € HT par collaborateur et par mois (promo), premier mois offert, engagement trimestriel |
+| **Tarif** | Non communiqué | Premier mois offert, puis dès 149 € HT par mois jusqu'à 99 utilisateurs, tous sites inclus (engagement trimestriel) |
 
 </div>
 
