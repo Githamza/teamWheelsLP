@@ -4,7 +4,7 @@ seoTitle: "Logiciel forfait mobilités durables : gestion employeur"
 description: "Gérer le forfait mobilités durables sans tableur : justificatifs de covoiturage par salarié, export pour la paie et la DSN, suivi des plafonds et reporting CO₂."
 slug: "logiciel-forfait-mobilites-durables"
 date: 2026-11-03
-lastmod: 2026-11-03
+lastmod: 2026-12-22
 draft: false
 layout: "pillar"
 keywords: ["logiciel forfait mobilités durables", "gestion forfait mobilités durables", "logiciel FMD", "outil FMD employeur", "justificatif FMD covoiturage", "FMD paie DSN", "reporting forfait mobilités durables"]
@@ -28,7 +28,7 @@ faq:
   - question: "Le logiciel gère-t-il le vélo et les autres modes du FMD ?"
     answer: "TeamWheels couvre le covoiturage, conducteur comme passager. Pour le vélo, la trottinette ou l'autopartage, le justificatif reste une attestation sur l'honneur ou une facture, à collecter à côté. Le montant total versé à chaque salarié doit rester dans les mêmes plafonds, tous modes confondus."
   - question: "Combien coûte TeamWheels pour gérer le FMD covoiturage ?"
-    answer: "Les justificatifs FMD sont inclus dans l'offre TeamWheels, à 3 € HT par collaborateur et par mois (tarif promotionnel, au lieu de 5 € HT). Le premier mois est offert, puis l'abonnement est souscrit avec un engagement trimestriel."
+    answer: "Les justificatifs FMD sont inclus dans l'offre TeamWheels, dès 149 € HT par mois pour toute l'entreprise, tous sites inclus. Le premier mois est offert, puis l'abonnement est souscrit avec un engagement trimestriel."
 ---
 
 **Vous versez, ou allez verser, le forfait mobilités durables (FMD) à vos salariés qui covoiturent ?** Le plus dur n'est pas de décider du montant. C'est de savoir chaque mois qui a covoituré, combien de jours, avec quelle preuve, et de transmettre ces chiffres à la paie sans tableur. Cette page explique ce qu'un logiciel FMD doit faire côté employeur et ce que fait TeamWheels.
@@ -89,7 +89,7 @@ Le [registre de preuve de covoiturage](https://covoiturage.beta.gouv.fr/) est un
 Un justificatif n'existe que si le trajet est enregistré. Les applications de covoiturage séparées perdent leurs utilisateurs après quelques semaines, et les relevés FMD se vident avec eux. TeamWheels vit dans Microsoft Teams, ouvert toute la journée par les salariés : connexion avec le compte Microsoft 365 (SSO Entra ID), aucune application à installer, données hébergées en Europe.
 
 - **Installation** : environ 5 minutes par un administrateur Microsoft 365.
-- **Tarif** : justificatifs FMD inclus, 3 € HT par collaborateur et par mois (tarif promotionnel, au lieu de 5 € HT). Premier mois offert, puis engagement trimestriel. Voir les [tarifs](/fr/pricing/).
+- **Tarif** : justificatifs FMD inclus, dès 149 € HT par mois pour toute l'entreprise, tous sites inclus. Premier mois offert, puis engagement trimestriel. Voir les [tarifs](/fr/pricing/).
 
 Le fonctionnement complet est décrit sur la page [logiciel de covoiturage entreprise](/fr/corporate-carpooling-software/).
 

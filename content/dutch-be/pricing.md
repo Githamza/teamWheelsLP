@@ -1,6 +1,6 @@
 ---
 title: "Prijzen carpoolsoftware voor bedrijven | TeamWheels"
-description: "Eenvoudige prijzen voor carpoolen in Microsoft Teams: eerste maand gratis, daarna € 3 per medewerker per maand excl. btw (in plaats van € 5) met een looptijd van telkens drie maanden, alles inbegrepen."
+description: "Carpoolen voor bedrijven in Microsoft Teams: eerste maand gratis, daarna vanaf € 149 per maand excl. btw voor uw hele bedrijf. Alle vestigingen inbegrepen."
 slug: "prijzen"
 draft: false
 layout: "pricing"
@@ -8,68 +8,45 @@ keywords: "prijs carpool app, carpoolsoftware prijzen, kostprijs carpoolen bedri
 
 # pricing
 pricing:
-  subtitle: "Eenvoudige en transparante prijzen"
-  title: "Eén prijs, alle functies"
+  subtitle: "Eén maandprijs voor uw hele bedrijf, alle vestigingen inbegrepen"
+  title: "Kies op basis van uw aantal gebruikers"
 
-# pricing cards
-pricing_card:
-  - name: "Eerste maand gratis"
-    currency: ""
-    price: "€0"
-    populer: false
-    content: "Een maand om TeamWheels gratis te testen, zonder kredietkaart"
-    buy_now_btn_link: ""
-    buy_now_btn_label: ""
-    free_trial_btn_link: "contact"
-    free_trial_btn_label: "Gratis maand starten"
-    teams_install: true   # "Add to Microsoft Teams" button (params teams_app) replaces the trial link
-    features: |
-      * Volledige Teams-app
-      * Chatbot
-      * Beheerdersdashboard
-      * Tot 50 medewerkers
-      * Support via e-mail
-      * Geen kredietkaart nodig
+# free first month, full-width banner above the cards
+pricing_trial:
+  title: "Eerste maand gratis"
+  content: "Een maand om TeamWheels gratis te testen, met maximaal 50 medewerkers en zonder kredietkaart"
+  btn_link: "contact"
+  btn_label: "Gratis maand starten"
+  teams_install: true   # "Add to Microsoft Teams" button (params teams_app) replaces the link above
 
-  - name: "TeamWheels"
-    currency: ""
-    old_price: "€5 /medewerker /maand excl. btw"
-    price: "€3 /medewerker /maand excl. btw"
-    promo_label: "Promotie: -40 %"
-    promo_note: "Exclusief aanbod, beperkt in de tijd"
-    populer: true
-    content: "Carpoolen voor bedrijven, eenvoudig en efficiënt"
-    buy_now_btn_link: "contact"
-    buy_now_btn_label: "Nu starten"
-    free_trial_btn_link: ""
-    free_trial_btn_label: ""
+# pricing cards: one per tier of data/pricing.yaml (ranges and prices live there)
+pricing_plans:
+  btn_link: "contact"
+  btn_label: "Nu starten"
+  enterprise:
+    name: "Enterprise"
+    btn_label: "Contact opnemen"
     features: |
-      * **Alles uit de gratis eerste maand, plus:**
-      * Onbeperkt aantal medewerkers
-      * Realtime opvolging van de CO₂-impact
-      * Automatisch overzicht van de gedeelde ritten
-      * Single sign-on met Microsoft Entra ID
-      * Uitgebreide statistieken
-      * Prioritaire support
-      * Gegevens gehost in Europa
-
-  - name: "Enterprise"
-    currency: ""
-    price: "Op maat"
-    populer: false
-    content: "Voor grote organisaties met specifieke noden"
-    buy_now_btn_link: "contact"
-    buy_now_btn_label: "Contact opnemen"
-    free_trial_btn_link: ""
-    free_trial_btn_label: ""
-    features: |
-      * **Alles uit TeamWheels, plus:**
-      * Meerdere sites en entiteiten
+      * **Alles uit de andere formules, plus:**
+      * Meerdere entiteiten
       * API en HR-integraties
       * Gegarandeerde SLA
       * Vaste accountmanager
       * Onboarding op maat
       * Duurzaamheidsrapporten op maat
+  note: "Alleen medewerkers die zich bij TeamWheels hebben geregistreerd, tellen mee. Alle functies en al uw vestigingen zijn inbegrepen. Looptijd van telkens drie maanden."
+  included_title: "Inbegrepen in elke formule"
+  included: |
+    * Al uw vestigingen inbegrepen
+    * Volledige Teams-app
+    * Chatbot
+    * Beheerdersdashboard
+    * Realtime opvolging van de CO₂-impact
+    * Automatisch overzicht van de gedeelde ritten
+    * Single sign-on met Microsoft Entra ID
+    * Uitgebreide statistieken
+    * Prioritaire support
+    * Gegevens gehost in Europa
 
 # FAQ
 faq:
@@ -87,7 +64,16 @@ faq:
       content: "Installeer TeamWheels vanuit de [Microsoft Teams Store](https://teams.microsoft.com/l/app/1e3c893b-b545-49ed-a249-1c7a25b0fa46): de gratis eerste maand start meteen, zonder verkoopgesprek. U krijgt een maand volledige toegang, zonder kredietkaart. Na die maand beslist u zelf of u verdergaat: daarna loopt het abonnement met een looptijd van telkens drie maanden."
 
     - title: "Is er een minimumaantal medewerkers?"
-      content: "Nee, TeamWheels past zich aan organisaties van elke grootte aan. Of u nu met 10 of met 10.000 bent, de prijs blijft dezelfde: € 3 per medewerker per maand excl. btw (promotieprijs, in plaats van € 5 excl. btw)."
+      content: "Nee. De eerste formule, van € 149 per maand excl. btw, geldt tot en met 99 gebruikers."
+
+    - title: "Wie telt mee als gebruiker?"
+      content: "Alleen medewerkers die zich bij TeamWheels hebben geregistreerd. Wie zich niet registreert, telt niet mee, ook niet als de app in het Teams-account van die medewerker is geïnstalleerd."
+
+    - title: "Wat als we meerdere vestigingen hebben?"
+      content: "Al uw vestigingen zijn inbegrepen in dezelfde formule. Een bedrijf met drie vestigingen en in totaal 80 gebruikers betaalt bijvoorbeeld € 149 per maand excl. btw."
+
+    - title: "Wat gebeurt er als we meer gebruikers hebben dan onze formule toelaat?"
+      content: "De dienst blijft gewoon werken. De formule wordt aangepast bij de driemaandelijkse verlenging, nooit in de loop van een kwartaal."
 
     - title: "Hoe zeg ik mijn abonnement op?"
       content: "Na de gratis eerste maand loopt het abonnement met een looptijd van telkens drie maanden: u kunt het opzeggen tegen het einde van elk kwartaal. Uw gegevens worden daarna verwijderd volgens de GDPR."

@@ -16,44 +16,52 @@
         {{end}}
       </div>
     </div>
-    <div class="row gy-3">
-      {{range .Params.pricing_card}}
-      <div class="col-lg-4 col-md-6">
-        <div class="pricing-card text-center rounded-md shadow-md pt-5 px-4 {{if .populer}}popular{{end}} {{if .old_price}}promo{{end}}" {{if .populer}}data-text="{{i18n `most_popular`}}"{{end}}>
-          <h3 class="h4">{{.name}}</h3>
 
-          {{if .old_price}}
-          {{/* Promo card: badge, struck-through old price, then the new price
-               split into a large amount ("3€") and its unit ("/seat /month"). */}}
-          {{with .promo_label}}<p class="pricing-promo-badge mb-3"><span aria-hidden="true">✦</span> {{.}} <span aria-hidden="true">✦</span></p>{{end}}
-          <p class="pricing-old-price mb-1"><s>{{.old_price}}</s></p>
-          {{$parts := split .price " "}}
-          <p class="pricing-promo-price font-secondary mb-2">
-            <span class="pricing-promo-amount">{{.currency}}{{index $parts 0}}</span>
-            <span class="pricing-promo-unit">{{delimit (after 1 $parts) " "}}</span>
+    {{with .Params.pricing_trial}}
+    <div class="pricing-trial rounded-md shadow-md">
+      <div class="pricing-trial__text">
+        <h3 class="h4 mb-2">{{.title}}</h3>
+        <p class="mb-0">{{.content | markdownify}}</p>
+      </div>
+      <div class="pricing-trial__cta">
+        {{if and .teams_install site.Params.teams_app.enable}}
+        {{ partial "teams-install.html" (dict "placement" "pricing" "admin" true "center" true) }}
+        {{else}}
+        <a class="btn btn-primary" href="{{.btn_link | absLangURL}}/">{{.btn_label}}</a>
+        {{end}}
+      </div>
+    </div>
+    {{end}}
+
+    {{/* Ranges and prices come from data/pricing.yaml, never from the page. */}}
+    {{with .Params.pricing_plans}}
+    {{$plans := .}}
+    <div class="pricing-grid">
+      {{range partial "pricing/tiers.html" $}}
+      {{$enterprise := cond (eq .id "enterprise") $plans.enterprise false}}
+        <div class="pricing-card pricing-tier{{if $enterprise}} pricing-tier--enterprise{{end}} text-center rounded-md shadow-md">
+          <p class="pricing-tier__name">{{with $enterprise}}{{.name}}{{else}}{{upper .id}}{{end}}</p>
+          <h3 class="pricing-tier__range">{{.range}}</h3>
+          <p class="pricing-tier__price font-secondary{{if not .unit}} pricing-tier__price--quote{{end}}">
+            <span class="pricing-tier__amount">{{.price}}</span>
+            {{with .unit}}<span class="pricing-tier__unit">{{.}}</span>{{end}}
           </p>
-          {{with .promo_note}}<p class="pricing-promo-note mb-3">{{.}}</p>{{end}}
-          {{else}}
-          <p class="h5 font-secondary fw-bold">{{.currency}}{{.price}}</p>
-          {{end}}
-
-          <p class="small">{{.content | markdownify}}</p>
-          {{if .buy_now_btn_link}}
-          <a class="btn btn-primary d-block" href="{{.buy_now_btn_link | absLangURL}}/">{{.buy_now_btn_label}}</a>
-          {{end}}
-          {{if and .teams_install site.Params.teams_app.enable}}
-          {{ partial "teams-install.html" (dict "placement" "pricing" "admin" true "center" true) }}
-          {{else if .free_trial_btn_link}}
-          <a class="btn btn-link d-block mt-1" href="{{.free_trial_btn_link | absLangURL}}/">{{.free_trial_btn_label}} &nbsp;<i class="fas fa-arrow-right small"></i></a>
-          {{end}}
-
-          <div class="features mt-1 text-start">
+          <a class="btn btn-primary d-block" href="{{$plans.btn_link | absLangURL}}/">{{with $enterprise}}{{.btn_label}}{{else}}{{$plans.btn_label}}{{end}}</a>
+          {{with $enterprise}}
+          <div class="features mt-3 text-start">
             {{.features | markdownify}}
           </div>
+          {{end}}
         </div>
-      </div>
       {{end}}
+
+      <div class="pricing-included rounded-md shadow-md">
+        <h3 class="h4 mb-3">{{.included_title}}</h3>
+        {{.included | markdownify}}
+        <p class="pricing-included__note">{{.note | markdownify}}</p>
+      </div>
     </div>
+    {{end}}
   </div>
 </section>
 

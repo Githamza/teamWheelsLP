@@ -2,7 +2,7 @@
 title: "Rachat de BlaBlaCar Daily par Karos : que faire pour votre covoiturage d'entreprise (ex-Klaxit, BBD) ?"
 seoTitle: "Karos rachète BlaBlaCar Daily : que faire en entreprise ?"
 date: 2026-09-30
-lastmod: 2026-11-03
+lastmod: 2026-12-22
 draft: false
 description: "Karos reprend BlaBlaCar Daily (ex-Klaxit) : contrat, données salariés, justificatifs FMD, dépendance à un acteur unique. Checklist de bascule et alternatives pour l'employeur."
 image: "images/blog/enterprise-carpooling.jpg"
@@ -172,7 +172,7 @@ Pour une entreprise qui sort de BlaBlaCar Daily ou de Klaxit, trois différences
 
 - **Aucun compte à recréer** : connexion avec le compte Microsoft 365 existant (SSO Entra ID), données dans votre tenant, hébergées en Europe.
 - **Aucune dépendance aux subventions** : le dispositif repose sur votre politique mobilité, pas sur une prime dont les règles peuvent changer.
-- **Une bascule rapide** : installation en quelques minutes, premier mois offert jusqu'à 50 collaborateurs, puis 3 € HT par collaborateur et par mois (tarif promotionnel, au lieu de 5 € HT) — voir les [tarifs](/fr/pricing/).
+- **Une bascule rapide** : installation en quelques minutes, premier mois offert jusqu'à 50 collaborateurs, puis dès 149 € HT par mois pour toute l'entreprise, tous sites inclus — voir les [tarifs](/fr/pricing/).
 
 À voir en 20 secondes : un salarié demande un trajet dans Microsoft Teams et rejoint un collègue en un clic.
 

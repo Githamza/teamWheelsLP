@@ -141,7 +141,7 @@ image_and_content_blocks:
     content: |
       Das ist kein Entweder-oder: Es ist dieselbe Fahrgemeinschafts-Software für Unternehmen, auf zwei Arten eingeführt.
 
-      **TeamWheels in der Standardversion** passt für die meisten Arbeitgeber: Die App wird unter dem Namen TeamWheels in Ihrem Microsoft-365-Tenant installiert, mit Ihren Standorten, Ihren Matching-Regeln und Ihrer Regelung für Pendlerleistungen. Fünf Minuten Installation, ein kostenloser erster Monat, ein Preis pro Mitarbeitendem.
+      **TeamWheels in der Standardversion** passt für die meisten Arbeitgeber: Die App wird unter dem Namen TeamWheels in Ihrem Microsoft-365-Tenant installiert, mit Ihren Standorten, Ihren Matching-Regeln und Ihrer Regelung für Pendlerleistungen. Fünf Minuten Installation, ein kostenloser erster Monat, ein Monatstarif für das ganze Unternehmen.
 
       **Die White-Label-Version** richtet sich an Großunternehmen, Campus, Kliniken und Gewerbegebiete, deren Teams unter eigenem Namen Fahrgemeinschaften bilden sollen. Einrichtung in wenigen Tagen, Preis auf Anfrage.
 
@@ -164,7 +164,7 @@ faq:
   - question: "Wie werden die Daten der Mitarbeitenden geschützt?"
     answer: "Die Authentifizierung erfolgt per SSO über Azure AD / Entra ID, und die Plattform ist DSGVO-konform und nach dem Prinzip Privacy by Design entwickelt."
   - question: "Was kostet eine Fahrgemeinschafts-Software für Unternehmen?"
-    answer: "Bei TeamWheels ist der erste Monat kostenlos, danach gelten transparente Preise ab 3 € pro Nutzer/Monat zzgl. MwSt. (Aktionspreis statt 5 €) mit vierteljährlicher Mindestlaufzeit. Die meisten Organisationen erreichen allein durch eingesparte Parkkosten bereits im ersten Quartal einen positiven ROI."
+    answer: "Bei TeamWheels ist der erste Monat kostenlos, danach gilt ein Tarif für das ganze Unternehmen ab 149 € pro Monat zzgl. MwSt. für bis zu 99 Nutzer, alle Standorte inklusive, mit vierteljährlicher Mindestlaufzeit. Die meisten Organisationen erreichen allein durch eingesparte Parkkosten bereits im ersten Quartal einen positiven ROI."
   - question: "Welche Länder unterstützt TeamWheels?"
     answer: "Unternehmen in den USA, Großbritannien und Kanada setzen TeamWheels bereits ein, und Frankreich wird vollständig unterstützt – einschließlich des Forfait Mobilité Durable."
   - question: "Wie wähle ich die beste Software für Fahrgemeinschaften aus?"

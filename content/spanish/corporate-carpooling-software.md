@@ -141,7 +141,7 @@ image_and_content_blocks:
     content: |
       No son opciones opuestas: es el mismo software de carpooling corporativo, desplegado de dos formas.
 
-      **TeamWheels estándar** se adapta a la gran mayoría de las empresas: la app se instala en su tenant de Microsoft 365 con el nombre TeamWheels, con sus sedes, sus reglas de emparejamiento y su política de beneficios de movilidad. Cinco minutos de instalación, el primer mes gratis y un precio por empleado.
+      **TeamWheels estándar** se adapta a la gran mayoría de las empresas: la app se instala en su tenant de Microsoft 365 con el nombre TeamWheels, con sus sedes, sus reglas de emparejamiento y su política de beneficios de movilidad. Cinco minutos de instalación, el primer mes gratis y una tarifa mensual para toda la empresa.
 
       **La versión de marca blanca** está pensada para grandes empresas, campus, hospitales y parques empresariales que quieren que sus equipos compartan coche con su propio nombre. Puesta en marcha en pocos días, precio bajo presupuesto.
 
@@ -173,7 +173,7 @@ faq:
   - question: "¿Cómo se protegen los datos de los empleados?"
     answer: "La autenticación se realiza mediante SSO con Azure AD / Entra ID, y la plataforma es conforme al RGPD, con privacidad desde el diseño."
   - question: "¿Cuánto cuesta un software de carpooling corporativo?"
-    answer: "TeamWheels ofrece el primer mes gratis y, después, un precio transparente por usuario desde 3 € por usuario/mes + IVA (precio promocional, antes 5 €) con compromiso trimestral. La mayoría de las organizaciones obtienen un ROI positivo en el primer trimestre solo con el ahorro en aparcamiento."
+    answer: "TeamWheels ofrece el primer mes gratis y, después, una tarifa para toda la empresa desde 149 € al mes, sin IVA, hasta 99 usuarios, con todos los centros incluidos y compromiso trimestral. La mayoría de las organizaciones obtienen un ROI positivo en el primer trimestre solo con el ahorro en aparcamiento."
   - question: "¿En qué países está disponible TeamWheels?"
     answer: "Empresas de Estados Unidos, Reino Unido y Canadá ya utilizan TeamWheels, con soporte completo para Francia, incluido el Forfait Mobilité Durable."
   - question: "¿Cómo elegir el mejor software de gestión del coche compartido?"

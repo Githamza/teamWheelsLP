@@ -1,19 +1,19 @@
 ---
 title: "Logiciel de Covoiturage Entreprise pour Microsoft Teams | TeamWheels"
-seoTitle: "Logiciel covoiturage entreprise dans Teams, 3 € HT | TeamWheels"
+seoTitle: "Logiciel covoiturage entreprise dans Teams, dès 149 € | TeamWheels"
 # Page cible unique de « logiciel / outil / application covoiturage entreprise ».
 # La requête informationnelle « covoiturage en entreprise » appartient au guide
 # /fr/blog/covoiturage-entreprise-guide-2026/ ; « covoiturage Microsoft Teams »
 # à /fr/covoiturage-microsoft-teams/.
-description: "Logiciel covoiturage entreprise intégré à Microsoft Teams : rien à installer, multi-sites, justificatifs FMD, reporting CO₂. Prix public : 3 € HT par collaborateur et par mois."
+description: "Logiciel covoiturage entreprise intégré à Microsoft Teams : rien à installer, multi-sites, justificatifs FMD, reporting CO₂. Prix public : dès 149 € HT par mois."
 keywords: "logiciel covoiturage entreprise, outil covoiturage entreprise, application covoiturage entreprise, covoiturage entreprise, plateforme covoiturage entreprise, covoiturage domicile-travail, logiciel covoiturage salariés, covoiturage inter-sites, Forfait Mobilité Durable"
 layout: "benefits"
-lastmod: 2026-11-04
+lastmod: 2026-12-22
 
 banner:
   subtitle: "Pour les équipes RH, Mobilité & RSE"
   title: "Logiciel Covoiturage Entreprise Intégré à Microsoft Teams"
-  description: "Lancez un programme de covoiturage domicile-travail que vos salariés utilisent vraiment, sans nouvelle app ni conduite du changement. Mise en relation des trajets sur un ou plusieurs sites, justificatifs FMD et reporting RSE, directement dans Microsoft Teams. Prix affiché : 3 € HT par collaborateur et par mois. Opérationnel en 5 minutes."
+  description: "Lancez un programme de covoiturage domicile-travail que vos salariés utilisent vraiment, sans nouvelle app ni conduite du changement. Mise en relation des trajets sur un ou plusieurs sites, justificatifs FMD et reporting RSE, directement dans Microsoft Teams. Prix affiché : dès 149 € HT par mois pour toute l'entreprise. Opérationnel en 5 minutes."
   button:
     enable: true
     button_label: "Demander une démo"
@@ -150,7 +150,7 @@ image_and_content_blocks:
       | **Connexion** | Compte personnel chez l'opérateur | Non communiqué | SSO Entra ID avec le compte Microsoft 365 |
       | **Multi-sites** | Non communiqué | Non communiqué | Oui, appariement par site et trajets inter-sites |
       | **Justificatifs FMD** | Preuves de trajets via l'opérateur | Non communiqué | Relevés mensuels par salarié, export paie |
-      | **Prix** | Pas de grille employeur publique | Sur devis | **Public : 3 € HT par collaborateur et par mois** (promo, au lieu de 5 € HT), premier mois offert |
+      | **Prix** | Pas de grille employeur publique | Sur devis | **Public : dès 149 € HT par mois** jusqu'à 99 utilisateurs, tous sites inclus, premier mois offert |
 
       </div>
 
@@ -211,10 +211,12 @@ image_and_content_blocks:
       | Offre | Prix | Ce qui est inclus |
       |---|---|---|
       | **Premier mois offert** | 0 € le premier mois | Application Teams complète, bot conversationnel, tableau de bord administrateur, jusqu'à 50 collaborateurs, sans carte bancaire |
-      | **TeamWheels** | **3 € HT par collaborateur et par mois** (promo, au lieu de 5 € HT) | Collaborateurs illimités, suivi CO₂ en temps réel, justificatifs FMD automatiques, SSO Entra ID, statistiques avancées, support prioritaire, données hébergées en Europe |
-      | **Entreprise** | Sur devis | Multi-sites et multi-entités, API et intégrations RH, SLA garanti, account manager dédié, onboarding personnalisé, rapports RSE sur mesure |
+      | **Jusqu'à 99 utilisateurs** | **149 € HT par mois** | Tous vos sites, suivi CO₂ en temps réel, justificatifs FMD automatiques, SSO Entra ID, statistiques avancées, support prioritaire, données hébergées en Europe |
+      | **De 100 à 299 utilisateurs** | **290 € HT par mois** | Les mêmes fonctionnalités, tous vos sites |
+      | **De 300 à 999 utilisateurs** | **590 € HT par mois** | Les mêmes fonctionnalités, tous vos sites |
+      | **Entreprise**, 1 000 utilisateurs et plus | Sur devis | Multi-entités, API et intégrations RH, SLA garanti, account manager dédié, onboarding personnalisé, rapports RSE sur mesure |
 
-      Le prix est le même que vous soyez 10 ou 10 000 : 3 € HT (tarif promo, au lieu de 5 € HT) par collaborateur et par mois, facturés mensuellement ou annuellement, avec un engagement trimestriel après le premier mois offert. Pour situer l'ordre de grandeur : une place de parking en zone urbaine coûte entre 100 et 300 € par mois ; un programme qui retire 20 voitures d'un site de 200 salariés rembourse la solution dès le premier trimestre, avant même de compter le FMD et le CO₂ évité.
+      Le forfait couvre toute l'entreprise, tous sites inclus. Seuls les salariés inscrits sur TeamWheels sont comptés. La facturation est mensuelle ou annuelle, avec un engagement trimestriel après le premier mois offert. Pour situer l'ordre de grandeur : une place de parking en zone urbaine coûte entre 100 et 300 € par mois ; un programme qui retire 20 voitures d'un site de 200 salariés rembourse la solution dès le premier trimestre, avant même de compter le FMD et le CO₂ évité.
 
       Le détail des offres, les moyens de paiement et les questions sur la facturation sont sur la page [tarifs →](/fr/pricing/)
     button:
@@ -228,7 +230,7 @@ image_and_content_blocks:
     content: |
       Les deux ne s'opposent pas : il s'agit du même logiciel de covoiturage entreprise, déployé de deux façons.
 
-      **TeamWheels en standard** convient à la grande majorité des employeurs : l'application s'installe dans votre tenant Microsoft 365 sous le nom TeamWheels, avec vos sites, vos règles d'appariement et votre politique FMD. Cinq minutes d'installation, un premier mois offert, un prix par collaborateur.
+      **TeamWheels en standard** convient à la grande majorité des employeurs : l'application s'installe dans votre tenant Microsoft 365 sous le nom TeamWheels, avec vos sites, vos règles d'appariement et votre politique FMD. Cinq minutes d'installation, un premier mois offert, un forfait mensuel pour toute l'entreprise.
 
       **La version en marque blanche** s'adresse aux grands comptes, campus, hôpitaux et zones d'activité qui veulent faire covoiturer leurs équipes sous leur propre nom. Mise en place en quelques jours, tarif sur devis.
 
@@ -260,7 +262,7 @@ faq:
   - question: "Combien de temps prend le déploiement ?"
     answer: "Environ 5 minutes pour l'installation : un administrateur Teams ajoute TeamWheels depuis Microsoft AppSource dans votre tenant Microsoft 365, accorde le consentement Entra ID et déclare vos sites. Pas de projet IT, pas d'infrastructure, pas d'app à faire télécharger. Comptez ensuite deux à quatre semaines de pilote avec 20 à 50 volontaires avant la généralisation."
   - question: "Combien coûte un logiciel de covoiturage entreprise ?"
-    answer: "TeamWheels offre le premier mois jusqu'à 50 collaborateurs, puis un tarif unique de 3 € HT par collaborateur et par mois (promo, au lieu de 5 € HT) avec engagement trimestriel, tout inclus (bot, appariement, justificatifs FMD, reporting CO₂, SSO, support prioritaire). Les grandes organisations multi-sites disposent d'une offre Entreprise sur devis. La plupart des clients atteignent un ROI positif dès le premier trimestre grâce aux seules économies de parking."
+    answer: "TeamWheels offre le premier mois jusqu'à 50 collaborateurs, puis un forfait par entreprise : 149 € HT par mois jusqu'à 99 utilisateurs, 290 € jusqu'à 299 utilisateurs et 590 € jusqu'à 999 utilisateurs, avec engagement trimestriel, tous sites et toutes fonctionnalités inclus (bot, appariement, justificatifs FMD, reporting CO₂, SSO, support prioritaire). À partir de 1 000 utilisateurs, l'offre Entreprise est sur devis. La plupart des clients atteignent un ROI positif dès le premier trimestre grâce aux seules économies de parking."
   - question: "Peut-on déployer une plateforme de covoiturage entreprise en marque blanche ?"
     answer: "Oui. TeamWheels se déploie en marque blanche dans votre propre tenant Microsoft 365, à votre marque et selon vos politiques IT. Les salariés s'authentifient avec leur compte professionnel existant via le SSO Azure AD / Entra ID : aucun compte séparé à provisionner, et l'expérience s'intègre à vos outils internes plutôt qu'à une app tierce."
   - question: "Comment les données des salariés sont-elles sécurisées ?"

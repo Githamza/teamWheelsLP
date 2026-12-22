@@ -222,38 +222,45 @@
     "GDPR compliant",
     "Multi-language (English, French)"
   ],
+  {{- /* Priced tiers only: the enterprise tier is on quote, so it has no Offer. */ -}}
+  {{- $pricing := hugo.Data.pricing }}
+  {{- $priced := where $pricing.tiers "price" "ne" nil }}
   "offers": {
     "@type": "AggregateOffer",
     "lowPrice": "0",
-    "highPrice": "3",
-    "priceCurrency": "EUR",
-    "offerCount": "2",
+    "highPrice": "{{ range last 1 $priced }}{{ .price }}{{ end }}",
+    "priceCurrency": "{{ $pricing.currency }}",
+    "offerCount": "{{ add 1 (len $priced) }}",
     "offers": [
       {
         "@type": "Offer",
         "name": "First month free",
         "price": "0",
-        "priceCurrency": "EUR",
-        "description": "First month free for up to 50 employees, then a quarterly commitment",
+        "priceCurrency": "{{ $pricing.currency }}",
+        "description": "First month free for up to {{ $pricing.trial.max_employees }} employees, then a quarterly commitment",
         "eligibleDuration": {
           "@type": "QuantitativeValue",
           "value": 1,
           "unitCode": "MON"
         }
-      },
+      }
+      {{- range $priced }},
       {
         "@type": "Offer",
-        "name": "TeamWheels",
-        "priceCurrency": "EUR",
+        "name": "TeamWheels, {{ .min }} to {{ .max }} users",
+        "price": "{{ .price }}",
+        "priceCurrency": "{{ $pricing.currency }}",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
-          "price": "3",
-          "priceCurrency": "EUR",
+          "price": "{{ .price }}",
+          "priceCurrency": "{{ $pricing.currency }}",
           "valueAddedTaxIncluded": false,
-          "unitText": "seat/month"
+          "unitCode": "MON",
+          "unitText": "month"
         },
-        "description": "Complete employee carpooling & commute management"
+        "description": "Monthly plan for the whole company, {{ .min }} to {{ .max }} registered users, all sites included"
       }
+      {{- end }}
     ]
   }
 }

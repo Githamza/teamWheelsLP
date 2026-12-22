@@ -222,3 +222,19 @@
 
 - id: hero_how_it_works
   translation: Voir comment ça fonctionne
+
+# Pricing cards (amounts and ranges come from data/pricing.yaml)
+- id: pricing_thousands_separator
+  translation: "\u00a0"
+- id: pricing_range_upto
+  translation: "Jusqu'à {{ .Max }} utilisateurs"
+- id: pricing_range_between
+  translation: "De {{ .Min }} à {{ .Max }} utilisateurs"
+- id: pricing_range_from
+  translation: "{{ .Min }} utilisateurs et plus"
+- id: pricing_custom
+  translation: "Sur devis"
+- id: pricing_amount
+  translation: "{{ .Amount }}\u00a0€"
+- id: pricing_unit
+  translation: "HT par mois"
